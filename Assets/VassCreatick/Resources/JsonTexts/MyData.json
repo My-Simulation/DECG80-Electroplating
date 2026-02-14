@@ -1,0 +1,1374 @@
+﻿{
+  "Items": [
+    {
+    "index": 1,
+    "title": "title",
+    "english": "<b>Introduction </b> ",
+    "hindi": "इंटरैक्टिव घड़ी का खेल",
+    "marathi": "इंटरॅक्टिव घड्याळ खेळ",
+    "telugu": "ఇంటరాక్టివ్ క్లాక్ గేమ్",
+    "gujarati": "<b>પરિચય</b>"
+  },
+    {
+        "index": 2,
+        "title": "rotateTitle",
+        "english": "● <indent=2em>The process of depositing a layer of any desired metal on another material using electricity is called electroplating.</indent=2em><br>● <indent=2em>It is a useful process widely employed in industries to coat metal objects with a thin layer of another metal.</b></indent=2em><br>● <indent=2em>This coating provides desirable properties, such as corrosion resistance or improved appearance, that the original metal lacks.</b></indent=2em><br>● <indent=2em>Objects are coated with expensive metals like chromium, gold, silver, etc., to improve their durability, shine, and corrosion resistance.</indent=2em>",
+        "hindi": "कृपया अपना डिवाइस घुमाएँ",
+        "marathi": "कृपया आपले डिव्हाइस फिरवा",
+        "telugu": "దయచేసి మీ పరికరాన్ని తిప్పండి",
+        "gujarati": "● <indent=2em>વિદ્યુતવહન દ્વારા કોઈ પદાર્થ પર કોઈ જરૂરી ધાતુનું આવરણ જમા કરવાની પ્રક્રિયાને ઈલેક્ટ્રૉપ્લેટિંગ કહે છે.</indent=2em><br>● <indent=2em>આ એક ઉપયોગી પ્રક્રિયા છે જેનો ઉદ્યોગોમાં ધાતુની વસ્તુઓ પર બીજી ધાતુનું પાતળું સ્તર ચડાવવા માટે તેનો ઉપયોગ કરવામાં આવે છે.</indent=2em><br>● <indent=2em>આ આવરણ મૂળ ધાતુમાં ન હોય તેવા જરૂરી ગુણધમો પૂરા પાડે છે, જેમ કે કાટ સામે રક્ષણ અથવા સારો દેખાવ.</indent=2em><br>● <indent=2em>પદાથોની મજબૂતી, ચમક અને ક્ષારણ સામે પ્રતિકારક શક્તિ વધારવા માટે તેના પર ક્રોમિયમ, સોનું, ચાંદી જેવી મોંઘી ધાતુઓનું આવરણ ચડાવવામાં આવે છે.</indent=2em>"
+    },
+    {
+        "index": 3,
+        "title": "rotateMessage",
+        "english": "● <indent=2em>Electroplating is the process of coating one metal over another using electricity.</indent><br>● <indent=2em>The anode supplies metal ions, while the cathode receives them, resulting in the formation of a metal coating. </indent><br>● <indent=2em>The applications of electroplating include protection (e.g., chrome-plated car parts to prevent rust), beautification (e.g., gold-plated jewellery for shine), and cost reduction (e.g., silver-plated cutlery instead of solid silver).</indent>",
+        "hindi": "यह गतिविधि लैंडस्केप मोड में सबसे अच्छी तरह अनुभव की जाती है।",
+        "marathi": "ही क्रियाकलाप लँडस्केप मोडमध्ये सर्वोत्तम अनुभवली जाते.",
+        "telugu": "ఈ కార్యాచరణ ల్యాండ్‌స్కేప్ మోడ్‌లో ఉత్తమంగా అనుభవించబడుతుంది.",
+        "gujarati": "● <indent=2em>ઈલેક્ટ્રૉપ્લેટિંગ એ વિદ્યુત વહનનો ઉપયોગ કરીને એક ધાતુ પર બીજી ધાતુનું આવરણ ચડાવવાની પ્રક્રિયા છે.</indent><br>● <indent=2em>એનોડ ધાતુના આયનો પૂરા પાડે છે, જ્યારે કેથોડ તેને મેળવે છે, જેના પરિણામે ધાતુનું આવરણ રચાય છે.</indent><br>● <indent=2em>ઈલેક્ટ્રૉપ્લેટિંગના ઉપયોગોમાં સુરક્ષા (દા.ત. કાટ અટકાવવા માટે કારના ભાગો પર ક્રોમિયમનું પ્લેટિંગ), સુશોભન (દા.ત. ચમક માટે સોનાનો ઢોળ ચડાવેલા આભૂષણો) અને ખર્ચમાં ઘટાડો (દા.ત. શુદ્ધ ચાંદીને બદલે સિલ્વર-પ્લેટેડ કટલરી) નો સમાવેશ થાય છે.</indent>"
+    },
+    {
+        "index": 4,
+        "title": "loadingMessage",
+        "english": "A new bicycle has shiny wheel rims. If these are accidentally scratched, the shiny coating comes off, revealing a not-so-shiny surface beneath.",
+        "hindi": "",
+        "marathi": "गेम लोड होत आहे...",
+        "telugu": "గేమ్ లోడ్ అవుతోంది...",
+        "gujarati": "નવી સાઈકલના પૈડાંની રીમ ચમકતી હોય છે. જો તેના પર આકસ્મિક રીતે ઉઝરડો પડે તો આવરણ ઉતરી જાય છે અને તેની નીચેની સપાટી એટલી ચળકતી હોતી નથી."
+    },
+    {
+        "index": 5,
+        "title": "closeGameTitle",
+        "english": "Here, a metal has a coating of another metal. Do you wonder how a layer of one metal can be deposited on top of another?",
+        "hindi": "गेम बंद करें",
+        "marathi": "खेळ बंद करा",
+        "telugu": "గేమ్ మూసివేయండి",
+        "gujarati": "અહીં, એક ધાતુની ઉપર બીજી ધાતુનું આવરણ ચડાવેલું હોય છે. શું તમને આશ્ચર્ય થાય છે કે એક ધાતુની સપાટી પર બીજી ધાતુનું આવરણ કેવી રીતે ચડાવવામાં આવે છે?"
+    },
+  {
+    "index": 6,
+    "title": "resetGameTitle",
+    "english": "Click on the bottom left corner of your screen",
+    "hindi": "गेम रीसेट करें",
+    "marathi": "खेळ रीसेट करा",
+    "telugu": "గేమ్ రీసెట్ చేయండి",
+    "gujarati": "તમારી સ્ક્રીનની નીચેના ડાબા ખૂણા પર ક્લિક કરો."
+  },
+    {
+        "index": 7,
+        "title": "setClockTo",
+        "english": "Battery",
+        "hindi": "घड़ी को इस पर सेट करें:",
+        "marathi": "घड्याळ येथे सेट करा:",
+        "telugu": "గడియారాన్ని దీనికి సెట్ చేయండి:",
+        "gujarati": "બેટરી"
+    },
+    {
+        "index": 8,
+        "title": "howToPlayTitle",
+        "english": "Copper plate",
+        "hindi": "कैसे खेलें",
+        "marathi": "कसे खेळायचे",
+        "telugu": "ఎలా ఆడాలి",
+        "gujarati": "તાંબાની પ્લેટ"
+    },
+    {
+        "index": 9,
+        "title": "clockTitle",
+        "english": "Iron spoon",
+        "hindi": "इंटरैक्टिव घड़ी",
+        "marathi": "इंटरॅक्टिव घड्याळ",
+        "telugu": "ఇంటరాక్టివ్ క్లాక్",
+        "gujarati": "લોખંડની ચમચી"
+    },
+    {
+        "index": 10,
+        "title": "clockDescription",
+        "english": "Copper sulphate solution",
+        "hindi": "समय निर्धारित करने के लिए सुइयों को घुमाएँ",
+        "marathi": "वेळ सेट करण्यासाठी काटे हलवा",
+        "telugu": "సమయాన్ని సెట్ చేయడానికి ముల్లులను కదిలించండి",
+        "gujarati": "કૉપર સલ્ફેટનું દ્રાવણ"
+    },
+    {
+        "index": 11,
+        "title": "checkButton",
+        "english": "Click next to learn more.",
+        "hindi": "जाँचें",
+        "marathi": "तपासा",
+        "telugu": "తనిఖీ చేయండి",
+        "gujarati": "વધુ જાણવા માટે આગલું પર ક્લિક કરો."
+    },
+  {
+    "index": 12,
+    "title": "nextButton",
+    "english": "Bits of paper",
+    "hindi": "अगला",
+    "marathi": "पुढील",
+    "telugu": "తదుపరి",
+    "gujarati": "કાગળના ટુકડા"
+  },
+  {
+    "index": 13,
+    "title": "feedbackCorrect",
+    "english": "Experiment",
+    "hindi": "🎉 बहुत बढ़िया काम!",
+    "marathi": "🎉 उत्कृष्ट कार्य!",
+    "telugu": "🎉 అద్భుతమైన పని!",
+    "gujarati": "પ્રયોગ"
+  },
+    {
+        "index": 14,
+        "title": "feedbackIncorrect",
+        "english": "Supplies the electric current required for the reaction to start.",
+        "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
+        "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+        "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
+        "gujarati": "પ્રક્રિયા શરૂ કરવા માટે જરૂરી વિદ્યુતપ્રવાહ પૂરો પાડે છે."
+    },
+    {
+        "index": 15,
+        "title": "feedbackIncorrectAMPM",
+        "english": "Connected to the positive terminal of the battery. It releases copper ions into the solution and acts as the anode.",
+        "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
+        "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+        "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
+        "gujarati": "બેટરીના ધન ધ્રુુવ સાથે જોડાયેલ છે. તે દ્રાવણમાં કૉપરના આયનો મુક્ત કરે છે અને એનોડ તરીકે વર્તે છે."
+    },
+    {
+        "index": 16,
+        "title": "timeOfDayMorning",
+        "english": "It’s connected to the battery’s negative terminal and acts as the cathode.",
+        "hindi": "सुबह",
+        "marathi": "सकाळ",
+        "telugu": "ఉదయం",
+        "gujarati": "તે બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલ છે અને કેથોડ તરીકે વર્તે છે."
+    },
+    {
+        "index": 17,
+        "title": "timeOfDayAfternoon",
+        "english": "Prepared by adding 2 tablespoons of copper sulphate and a few drops of sulphuric acid to distilled water. This solution conducts electricity and carries copper ions.",
+        "hindi": "दोपहर",
+        "marathi": "दुपार",
+        "telugu": "మధ్యాహ్నం",
+        "gujarati": "નિસ્યંદિત પાણીમાં 2 ચમચી કૉપર સલ્ફેટ અને સલ્ફ્યુરિક ઍસિડના થોડાં ટીપાં ઉમેરીને તૈયાર કરવામાં આવે છે. આ દ્રાવણ વિદ્યુતનું વહન કરે છે અને કૉપર આયનો ધરાવે છે."
+    },
+  {
+    "index": 18,
+    "title": "timeOfDayEvening",
+    "english": "Small pieces of paper. These are used to check if an object is charged — if charged, the object will attract them.",
+    "hindi": "शाम",
+    "marathi": "संध्याकाळ",
+    "telugu": "సాయంత్రం",
+    "gujarati": "કાગળના નાના ટુકડા. કોઈ વસ્તુ વીજભારિત છે કે નહીં તે તપાસવા માટે આનો ઉપયોગ થાય છે — જો વસ્તુ વીજભારિત હશે, તો તે તેને આકર્ષશે."
+  },
+  {
+    "index": 19,
+    "title": "timeOfDayNight",
+    "english": "A spoon made of metal.",
+    "hindi": "रात",
+    "marathi": "रात्र",
+    "telugu": "రాత్రి",
+    "gujarati": "ધાતુની બનેલી ચમચી."
+  },
+  {
+    "index": 20,
+    "title": "completeTitle",
+    "english": "An object made from rubber used to remove pencil marks",
+    "hindi": "✨आप एक टाइम निंजा हैं!✨",
+    "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+    "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
+    "gujarati": "પેન્સિલના નિશાન ભૂંસવા માટે વપરાતી રબરની બનેલી વસ્તુ."
+  },
+  {
+    "index": 21,
+    "title": "completeMessage",
+    "english": "Object",
+    "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
+    "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+    "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
+    "gujarati": "વસ્તુ"
+  },
+  {
+    "index": 22,
+    "title": "statFirstTry",
+    "english": "Plastic refill",
+    "hindi": "पहली कोशिश में सही",
+    "marathi": "पहिल्या प्रयत्नात बरोबर",
+    "telugu": "మొదటి ప్రయత్నంలో సరి",
+    "gujarati": "પ્લાસ્ટિકની રિફિલ"
+  },
+  {
+    "index": 23,
+    "title": "A ray detected in the direction",
+    "english": "Practice",
+    "hindi": "सटीकता",
+    "marathi": "अचूकता",
+    "telugu": "ఖచ్చితత్వం",
+    "gujarati": "પ્રેક્ટિસ"
+  },
+  {
+    "index": 24,
+    "title": "playAgainTitle",
+    "english": "Select the type of object from the drop down menu.",
+    "hindi": "फिर से खेलें",
+    "marathi": "पुन्हा खेळा",
+    "telugu": "మళ్లీ ఆడండి",
+    "gujarati": "ડ્રોપ ડાઉન મેનૂમાંથી વસ્તુનો પ્રકાર પસંદ કરો."
+  },
+    {
+        "index": 25,
+        "title": "tutorialTitle",
+        "english": "Drag labels to appropriate places",
+        "hindi": "कैसे खेलें",
+        "marathi": "कसे खेळायचे",
+        "telugu": "ఎలా ఆడాలి",
+        "gujarati": "ડ્રોપ ડાઉન મેનૂમાંથી વસ્તુનો પ્રકાર પસંદ કરો."
+    },
+  {
+    "index": 26,
+    "title": "tutorialDescription",
+    "english": "Select the type of material from the drop down menu.",
+    "hindi": "एक इंटरैक्टिव घड़ी के साथ समय बताना सीखें!",
+    "marathi": "एका इंटरॅक्टिव घड्याळाने वेळ सांगायला शिका!",
+    "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
+    "gujarati": "ડ્રોપ ડાઉન મેનૂમાંથી સામગ્રીનો પ્રકાર પસંદ કરો."
+  },
+  {
+    "index": 27,
+    "title": "tutorialStep1",
+    "english": "Click on the play button to rub the object with the material.",
+    "hindi": "प्रश्न में समय देखें।",
+    "marathi": "प्रश्नातील वेळ पहा.",
+    "telugu": "ప్రశ్నలో సమయం చూడండి.",
+    "gujarati": "વસ્તુને પદાર્થ સાથે ઘસવા માટે 'પ્લે’ બટન પર ક્લિક કરો."
+  },
+    {
+        "index": 28,
+        "title": "tutorialStep2",
+        "english": "From the other electrode, a copper plate, an equal amount of copper gets dissolved in the solution. Thus, the loss of copper from the solution is restored and the process continues. This means that copper gets transferred from one electrode to the other.",
+        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
+        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
+        "gujarati": "બીજા ઈલેક્ટ્રૉડ પરથી, જે  તાંબાની પ્લેટનું બનેલું છે, તેમાંથી સમાન માત્રાનું કૉપર દ્રાવણમાં ઓગળી જાય છે. આ પ્રકારે, દ્રાવણમાં કૉપરની જે ખોટ પડી છે તે દ્રાવણમાં પુનઃસ્થાપિત થઈ જાય છે અને પ્રક્રિયા ચાલુ રહે છે. આનો અર્થ એ થયો કે કૉપર એક ઈલેક્ટ્રૉડ પરથી બીજા ઈલેક્ટ્રૉડ પર સ્થાનાંતરિત થાય છે."
+    },
+    {
+        "index": 29,
+        "title": "tutorialStep3",
+        "english": "When an electric current is passed through the copper sulphate solution, copper sulphate dissociates into copper and sulphate. The free copper gets drawn to the electrode connected to the negative terminal of the battery and gets deposited on it.",
+        "hindi": "दृश्य को दिन से रात में बदलते हुए देखें!",
+        "marathi": "दृश्य दिवसापासून रात्रीत बदलताना पहा!",
+        "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
+        "gujarati": "જ્યારે કૉપર સલ્ફેટના દ્રાવણમાંથી વિદ્યુતપ્રવાહ પસાર થાય છે, ત્યારે કૉપર સલ્ફેટ એ કૉપર અને સલ્ફેટમાં છૂટું પડે છે. મુક્ત થયેલું તાંબું બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ તરફ આકષાય છે અને તેના પર જમા થાય છે."
+    },
+  {
+    "index": 30,
+    "title": "tutorialStep4",
+    "english": "Click on the reset button",
+    "hindi": "जब आप तैयार हों तो जाँचें पर क्लिक करें।",
+    "marathi": "तुम्ही तयार झाल्यावर तपासा वर क्लिक करा.",
+    "telugu": "మీరు సిద్ధంగా ఉన్నప్పుడు తనిఖీ చేయండి క్లిక్ చేయండి.",
+    "gujarati": "રીસેટ બટન પર ક્લિક કરો. "
+  },
+    {
+        "index": 31,
+        "title": "Ammeter",
+        "english": "Click on the battery to switch on the power.",
+        "hindi": "क्या आप वाकई गेम बंद करना चाहते हैं? आपकी प्रगति खो जाएगी।",
+        "marathi": "तुम्हाला खात्री आहे की तुम्हाला गेम बंद करायचा आहे? तुमची प्रगती गमावली जाईल.",
+        "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
+        "gujarati": "પાવર ચાલુ કરવા માટે બેટરી પર ક્લિક કરો."
+    },
+    {
+        "index": 32,
+        "title": "confirmYes",
+        "english": "As the current passes through the solution, the copper plate becomes _____.",
+        "hindi": "हाँ",
+        "marathi": "होय",
+        "telugu": "అవును",
+        "gujarati": "જેમ દ્રાવણમાંથી વિદ્યુતપ્રવાહ પસાર થાય છે, તેમ તાંબાની પ્લેટ _____ બને છે. "
+    },
+    {
+        "index": 33,
+        "title": "Real and Erect ",
+        "english": "thicker",
+        "hindi": "नहीं",
+        "marathi": "नाही",
+        "telugu": "కాదు",
+        "gujarati": "જાડી"
+    },
+    {
+        "index": 34,
+        "title": "languageSelectTitle",
+        "english": "thinner",
+        "hindi": "भाषा चुनें",
+        "marathi": "भाषा निवडा",
+        "telugu": "భాషను ఎంచుకోండి",
+        "gujarati": "પાતળી"
+    },
+  {
+    "index": 35,
+    "title": "langPopupTitle",
+    "english": "When two similar objects are rubbed with the same material, they acquire similar types of charges. Such similarly charged objects repel each other.",
+    "hindi": "अपनी भाषा चुनें",
+    "marathi": "तुमची भाषा निवडा",
+    "telugu": "మీ భాషను ఎంచుకోండి",
+    "gujarati": "જ્યારે બે સમાન વસ્તુઓને એક જ પદાર્થ સાથે ઘસવામાં આવે છે, ત્યારે તે સમાન પ્રકારનો વીજભાર મેળવે છે. આવા સમાન વીજભાર ધરાવતા પદાર્થો એકબીજાને અપાકર્ષે છે."
+  },
+  {
+    "index": 36,
+    "title": "langPopupSubtitle",
+    "english": "Submit",
+    "hindi": "ऐप में इस्तेमाल करने के लिए भाषा चुनें।",
+    "marathi": "अॅपमध्ये वापरण्यासाठी भाषा निवडा.",
+    "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
+    "gujarati": "સબમિટ"
+  },
+  {
+    "index": 37,
+    "title": "checkButton",
+    "english": "Click on the woollen cloth.", 
+    "hindi": "जाँचें",
+    "marathi": "तपासा",
+    "telugu": "తనిఖీ చేయండి",
+    "gujarati": "ઊનના કાપડ પર ક્લિક કરો."
+  },
+  {
+    "index": 38,
+    "title": "nextButton",
+    "english": "After rubbing with the same material, both balloons acquire like charges and move away from each other.",
+    "hindi": "अगला",
+    "marathi": "पुढील",
+    "telugu": "తదుపరి",
+    "gujarati": "એક જ પદાર્થ સાથે ઘસ્યા પછી, બંને ફુગ્ગા સમાન વીજભાર મેળવે છે અને એકબીજાથી દૂર જાય છે."
+  },
+  {
+    "index": 39,
+    "title": "feedbackCorrect",
+    "english": " Click on ball pen refill.",
+    "hindi": "🎉 बहुत बढ़िया काम!",
+    "marathi": "🎉 उत्कृष्ट कार्य!",
+    "telugu": "🎉 అద్భుతమైన పని!",
+    "gujarati": "બોલપેનની રિફિલ પર ક્લિક કરો."
+  },
+  {
+    "index": 40,
+    "title": "feedbackIncorrect",
+    "english": "Ok",
+    "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
+    "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+    "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
+    "gujarati": "બરાબર"
+  },
+  {
+    "index": 41,
+    "title": "feedbackIncorrectAMPM",
+    "english": "A charged ball pen refill repels a charged balloon.",
+    "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
+    "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+    "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
+    "gujarati": "વીજભારિત રિફિલ વીજભારિત ફુગ્ગાને અપાકર્ષે છે."
+  },
+  {
+    "index": 42,
+    "title": "timeOfDayMorning",
+    "english": "True",
+    "hindi": "सुबह",
+    "marathi": "सकाळ",
+    "telugu": "ఉదయం",
+    "gujarati": "સાચું"
+  },
+  {
+    "index": 43,
+    "title": "timeOfDayAfternoon",
+    "english": "False",
+    "hindi": "दोपहर",
+    "marathi": "दुपार",
+    "telugu": "మధ్యాహ్నం",
+    "gujarati": "ખોટું"
+  },
+  {
+    "index": 44,
+    "title": "In front of the mirror",
+    "english": "The balloon and refill acquire opposite charges when they are rubbed with the woollen cloth. Due to these opposite charges. A charged refill attracts a charged balloon.",
+    "hindi": "शाम",
+    "marathi": "संध्याकाळ",
+    "telugu": "సాయంత్రం",
+    "gujarati": "જ્યારે ફુગ્ગા અને રિફિલને ઊનના કાપડ સાથે ઘસવામાં આવે છે ત્યારે તે વિરુદ્ધ (અસમાન) વીજભાર મેળવે છે. આ વિરુદ્ધ વીજભારને કારણે, વીજભારિત રિફિલ વીજભારિત ફુગ્ગાને આકર્ષે છે."
+  },
+    {
+        "index": 45,
+        "title": "timeOfDayNight",
+        "english": "The experiment is complete. Click on the bottom left corner of your screen for more.",
+        "hindi": "रात",
+        "marathi": "रात्र",
+        "telugu": "రాత్రి",
+        "gujarati": "પ્રવૃિત્ત પૂર્ણ થઈ છે. તેના વિશે વધુ જાણવા માટે, નીચેના ડાબા ખૂણામાં આપેલા વિકલ્પો પર ક્લિક કરો."
+    },
+    {
+        "index": 46,
+        "title": "completeTitle",
+        "english": "In copper electroplating using copper sulphate solution, copper gets deposited on the _____.",
+        "hindi": "✨आप एक टाइम निंजा हैं!✨",
+        "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+        "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
+        "gujarati": "કૉપર સલ્ફેટના દ્રાવણનો ઉપયોગ કરીને થતા ઈલેક્ટ્રૉપ્લેટિંગમાં, કૉપર _____ પર જમા થાય છે."
+    },
+    {
+        "index": 47,
+        "title": "completeMessage",
+        "english": "electrode connected to the negative terminal",
+        "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
+        "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+        "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
+        "gujarati": "ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ"
+    },
+    {
+        "index": 48,
+        "title": "statFirstTry",
+        "english": "electrode connected to the positive terminal",
+        "hindi": "पहली कोशिश में सही",
+        "marathi": "पहिल्या प्रयत्नात बरोबर",
+        "telugu": "మొదటి ప్రయత్నంలో సరి",
+        "gujarati": "ધન ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ"
+    },
+    {
+        "index": 49,
+        "title": "statAccuracy",
+        "english": "battery terminal",
+        "hindi": "सटीकता",
+        "marathi": "अचूकता",
+        "telugu": "ఖచ్చితత్వం",
+        "gujarati": "બેટરીના ધ્રુુવો"
+    },
+    {
+        "index": 50,
+        "title": "playAgainTitle",
+        "english": "surface of the solution",
+        "hindi": "फिर से खेलें",
+        "marathi": "पुन्हा खेळा",
+        "telugu": "మళ్లీ ఆడండి",
+        "gujarati": "દ્રાવણની સપાટી"
+    },
+    {
+        "index": 51,
+        "title": "Telescope",
+        "english": "Correct! When the current is passed, free copper from the solution gets deposited on the electrode connected to the negative terminal of the battery.",
+        "hindi": "कैसे खेलें",
+        "marathi": "कसे खेळायचे",
+        "telugu": "ఎలా ఆడాలి",
+        "gujarati": "સાચું! જ્યારે પ્રવાહ પસાર થાય છે, ત્યારે દ્રાવણમાંથી મુક્ત થયેલું કૉપર બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે."
+    },
+    {
+        "index": 52,
+        "title": "shaving mirror",
+        "english": "Incorrect! When the current is passed, free copper from the solution gets deposited on the electrode connected to the negative terminal of the battery. ",
+        "hindi": "एक इंटरैक्टिव घड़ी के साथ समय बताना सीखें!",
+        "marathi": "एका इंटरॅक्टिव घड्याळाने वेळ सांगायला शिका!",
+        "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
+        "gujarati": "ખોટું! જ્યારે વિદ્યુતપ્રવાહ પસાર થાય છે, ત્યારે દ્રાવણમાંથી મુક્ત થયેલું કૉપર બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે."
+    },
+    {
+        "index": 53,
+        "title": "tutorialStep1",
+        "english": "A bicycle handle is shiny and does not rust easily because it is _____.",
+        "hindi": "प्रश्न में समय देखें।",
+        "marathi": "प्रश्नातील वेळ पहा.",
+        "telugu": "ప్రశ్నలో సమయం చూడండి.",
+        "gujarati": "સાઈકલનું હેન્ડલ ચમકદાર હોય છે અને તેને સરળતાથી કાટ લાગતો નથી કારણ કે તે _____ હોય છે."
+    },
+    {
+        "index": 54,
+        "title": "tutorialStep2",
+        "english": "made completely of chromium     ",
+        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
+        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
+        "gujarati": "સંપૂર્ણપણે ક્રોમિયમનું બનેલું"
+    },
+    {
+        "index": 55,
+        "title": "tutorialStep3",
+        "english": "painted with chromium",
+        "hindi": "दृश्य को दिन से रात में बदलते हुए देखें!",
+        "marathi": "दृश्य दिवसापासून रात्रीत बदलताना पहा!",
+        "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
+        "gujarati": "ક્રોમિયમથી રંગેલું"
+    },
+    {
+        "index": 56,
+        "title": "tutorialStep4",
+        "english": "mixed with chromium during manufacture",
+        "hindi": "जब आप तैयार हों तो जाँचें पर क्लिक करें।",
+        "marathi": "तुम्ही तयार झाल्यावर तपासा वर क्लिक करा.",
+        "telugu": "మీరు సిద్ధంగా ఉన్నప్పుడు తనిఖీ చేయండి క్లిక్ చేయండి.",
+        "gujarati": "ઉત્પાદન દર િમયાન ક્રોમિયમ સાથે  મિશ્રિત"
+    },
+    {
+        "index": 57,
+        "title": "closeConfirmMessage",
+        "english": "Let us explore",
+        "hindi": "क्या आप वाकई गेम बंद करना चाहते हैं? आपकी प्रगति खो जाएगी।",
+        "marathi": "तुम्हाला खात्री आहे की तुम्हाला गेम बंद करायचा आहे? तुमची प्रगती गमावली जाईल.",
+        "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
+        "gujarati": "ચાલો જાણીએ"
+    },
+    {
+        "index": 58,
+        "title": "confirmYes",
+        "english": "electroplated with chromium",
+        "hindi": "हाँ",
+        "marathi": "होय",
+        "telugu": "అవును",
+        "gujarati": "ક્રોમિયમનું ઈલેક્ટ્રૉપ્લેટિંગ કરેલું"
+    },
+    {
+        "index": 59,
+        "title": "Real and Erect",
+        "english": "Correct! Chromium electroplating improves the durability and creates a polished effect. Hence, it would be the best choice for plating the handlebars.",
+        "hindi": "नहीं",
+        "marathi": "नाही",
+        "telugu": "కాదు",
+        "gujarati": "સાચું! ક્રોમિયમ ઈલેક્ટ્રૉપ્લેટિંગ ટકાઉપણું વધારે છે અને ચળકાટ આપે છે. તેથી, સાઈકલના હેન્ડલ  પર પ્લેટિંગ માટે તે શ્રેષ્ઠ વિકલ્પ છે."
+    },
+    {
+        "index": 60,
+        "title": "languageSelectTitle",
+        "english": "Incorrect! Chromium electroplating improves the durability and creates a polished effect. Hence, it would be the best choice for plating the handlebars.",
+        "hindi": "भाषा चुनें",
+        "marathi": "भाषा निवडा",
+        "telugu": "భాషను ఎంచుకోండి",
+        "gujarati": "ખોટું! ક્રોમિયમ ઈલેક્ટ્રૉપ્લેટિંગ ટકાઉપણું વધારે છે અને ચળકાટ આપે છે. તેથી, સાઈકલના હેન્ડલ પર પ્લેટિંગ માટે તે શ્રેષ્ઠ વિકલ્પ છે. "
+    },
+  {
+    "index": 61,
+    "title": "langPopupTitle",
+    "english": "That’s correct!",
+    "hindi": "अपनी भाषा चुनें",
+    "marathi": "तुमची भाषा निवडा",
+    "telugu": "మీ భాషను ఎంచుకోండి",
+    "gujarati": "તે સાચું છે!"
+  },
+  {
+    "index": 62,
+    "title": "langPopupSubtitle",
+    "english": "That’s incorrect!",
+    "hindi": "ऐप में इस्तेमाल करने के लिए भाषा चुनें।",
+    "marathi": "अॅपमध्ये वापरण्यासाठी भाषा निवडा.",
+    "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
+    "gujarati": "તે ખોટું છે!"
+  },
+    {
+        "index": 63,
+        "title": "langPopupSubtitle",
+        "english": "During an electroplating experiment with electrodes A and B, the metal was deposited at electrode B. What will happen if the electrodes are interchanged?",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "ઈલેક્ટ્રૉડ A અને B સાથેના ઈલેક્ટ્રૉપ્લેટિંગ પ્રયોગ દર િમયાન, ધાતુ ઈલેક્ટ્રૉડ B પર જમા થઈ હતી. જો ઈલેક્ટ્રૉડની અદલાબદલી કરવામાં આવે તો શું થશે?"
+    },
+    {
+        "index": 64,
+        "title": "Focal Length",
+        "english": "No coating will occur",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "કોઈ આવરણ થશે નહીં."
+    },
+   {
+    "index": 65,
+    "title": "Gujarati",
+    "english": "Object",
+    "hindi": "",
+    "marathi": "U]HZFTL",
+    "telugu": "",
+    "gujarati": "વસ્તુ"
+  },
+   {
+    "index": 66,
+    "title": "langPopupSubtitle",
+    "english": "Labels",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "લેબલ્સ"
+  },
+    {
+    "index": 67,
+    "title": "langPopupSubtitle",
+    "english": "Quiz",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રશ્નોત્તરી"
+  },
+    {
+        "index": 68,
+        "title": "Activity",
+        "english": "Activity",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "પ્રવૃ િત્ત",
+        "gujarati": "પ્રવૃિત્ત"
+    },
+   {
+    "index": 69,
+    "title": "langPopupSubtitle",
+    "english": "Summary",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સારાંશ"
+  },
+   {
+    "index": 70,
+    "title": "langPopupSubtitle",
+    "english": "Observation Table",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "નિરીક્ષણ કોષ્ટક"
+  },
+    {
+    "index": 71,
+    "title": "langPopupSubtitle",
+    "english": "Question",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રશ્ન"
+  },
+   {
+    "index": 72,
+    "title": "langPopupSubtitle",
+    "english": "Continue",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ચાલુ રાખો"
+  },
+   {
+    "index": 73,
+    "title": "langPopupSubtitle",
+    "english": "Click on any label to zoom in and read about it.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કોઈપણ લેબલ પર ક્લિક કરીને ઝૂમ ઇન કરો અને તેના વિશે વાંચો."
+  },
+    {
+        "index": 74,
+        "title": "langPopupSubtitle",
+        "english": "The metal will deposit on electrode A",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "ધાતુ ઈલેક્ટ્રૉડ A પર જમા થશે."
+    },
+    {
+        "index": 75,
+        "title": "langPopupSubtitle",
+        "english": "The solution will stop conducting",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "દ્રાવણ વિદ્યુતવહન કરવાનું બંધ કરશે."
+    },
+    {
+        "index": 76,
+        "title": "langPopupSubtitle",
+        "english": "The metal will continue to deposit at electrode B",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "ધાતુ ઈલેક્ટ્રૉડ B પર જમા થવાનું ચાલુ રાખશે."
+    },
+    {
+        "index": 77,
+        "title": "langPopupSubtitle",
+        "english": "Incorrect! The metal always deposits at the electrode connected to the negative terminal. When these were interchanged, electrode A became the negative electrode.",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "ખોટું! ધાતુ હંમેશા ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે. જ્યારે તેની અદલાબદલી કરવામાં આવી, ત્યારે ઈલેક્ટ્રૉડ A ઋણ ઈલેક્ટ્રૉડ બન્યો."
+    },
+    {
+        "index": 78,
+        "title": "langPopupSubtitle",
+        "english": "Correct! The metal always deposits at the electrode connected to the negative terminal. When these were interchanged, electrode A became the negative electrode.",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "સાચું! ધાતુ હંમેશા ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે. જ્યારે તેની અદલાબદલી કરવામાં આવી, ત્યારે ઈલેક્ટ્રૉડ A ઋણ ઈલેક્ટ્રૉડ બન્યો."
+    },
+  {
+    "index": 79,
+    "title": "langPopupSubtitle",
+    "english": "The density of water is lower than air",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણીની ઘનતા હવાની ઘનતા કરતાં ઓછી છે."
+  },
+  {
+    "index": 80,
+    "title": "langPopupSubtitle",
+    "english": "Water pressure pushes the bucket upward, making it feel lighter.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણીનું દબાણ ડોલને ઉપર ધકેલે છે, જેનાથી તે હલકી લાગશે."
+  },
+  {
+    "index": 81,
+    "title": "langPopupSubtitle",
+    "english": "Accuracy",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ચોકસાઈ"
+  },
+  {
+    "index": 82,
+    "title": "langPopupSubtitle",
+    "english": "Incorrect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ખોટું"
+  },
+  {
+    "index": 83,
+    "title": "langPopupSubtitle",
+    "english": "Correct",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સાચું"
+  },
+  {
+    "index": 84,
+    "title": "langPopupSubtitle",
+    "english": "Correct! The buoyant force exerted by water reduces the effective weight of the bucket, making it easier to lift.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સાચું! પાણી દ્વારા લગાવવામાં આવતું ઉત્પ્લાવક બળ ડોલ પર લાગતું અસરકારક બળ ઓછું કરે છે, જે તેને ઊંચકવામાં સરળ બનાવે છે."
+  },
+  {
+    "index": 85,
+    "title": "langPopupSubtitle",
+    "english": "Show Label",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "લેબલ બતાવો"
+  },
+  {
+    "index": 86,
+    "title": "langPopupSubtitle",
+    "english": "Woollen cloth",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊનનું કાપડ"
+  },
+  {
+    "index": 87,
+    "title": "infinity1",
+    "english": "Store Data",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "માહિતી સંગ્રહ"
+  },
+  {
+    "index": 88,
+    "title": "Click on the Store data button to record the observation",
+    "english": "Reset",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "રીસેટ"
+  },
+  {
+    "index": 89,
+    "title": "At C",
+    "english": "Move the slider to see how changes in voltage affect the current",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વોલ્ટેજમાં ફેરફાર કરતા તે વિદ્યુતપ્રવાહને કેવી રીતે અસર કરે છે. તે જોવા માટે સ્લાઈડરને ખસેડો."
+  },
+  {
+    "index": 90,
+    "title": "Between F And C",
+    "english": "Between F And C",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "F અને C વચ્ચે"
+  },
+  {
+    "index": 91,
+    "title": "At F",
+    "english": "At F",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "F પર"
+  },
+  {
+    "index": 92,
+    "title": "Between P And F",
+    "english": "Between P And F",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "P અને F વચ્ચે"
+  },
+  {
+    "index": 93,
+    "title": "langPopupSubtitle",
+    "english": "An image is the reproduction of an object formed by reflection (in mirrors).",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબ એ પરાવર્તન (અરીસામાં) દ્વારા રચાયેલી વસ્તુની પ્રતિકૃતિ છે."
+  },
+  {
+    "index": 94,
+    "title": "langPopupSubtitle",
+    "english": "The focal length is the distance between the pole (P) and the principal focus (F) of the mirror.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કેન્દ્ર લંબાઈ એ અરીસાના ધ્રુુવ (P) અને મુખ્ય કેન્દ્ર (F) વચ્ચેનું અંતર છે."
+  },
+  {
+    "index": 95,
+    "title": "langPopupSubtitle",
+    "english": "Position of the Object",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વસ્તુની સ્થિતિ"
+  },
+  {
+    "index": 96,
+    "title": "langPopupSubtitle",
+    "english": "Between infinity and pole P of the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અનંત અને અરીસાના પોલ P વચ્ચે"
+  },
+  {
+    "index": 97,
+    "title": "langPopupSubtitle",
+    "english": "At Focus (F′)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F′) પર"
+  },
+  {
+    "index": 98,
+    "title": "langPopupSubtitle",
+    "english": "At Centre of Curvature (C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વક્રતા કેન્દ્ર (C) પર"
+  },
+  {
+    "index": 100,
+    "title": "langPopupSubtitle",
+    "english": "Between Focus (F) and Centre (C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F) અને કેન્દ્ર (C) વચ્ચે"
+  },
+  {
+    "index": 101,
+    "title": "langPopupSubtitle",
+    "english": "S.No",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ક્રમ"
+  },
+  {
+    "index": 102,
+    "title": "langPopupSubtitle",
+    "english": "Between Focus (F) and Mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F) અને અરીસા વચ્ચે"
+  },
+  {
+    "index": 103,
+    "title": "langPopupSubtitle",
+    "english": "Position of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબની સ્થિતિ"
+  },
+  {
+    "index": 104,
+    "title": "langPopupSubtitle",
+    "english": "At focus F', Behind the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ F′ પર, અરીસાની પાછળ"
+  },
+  {
+    "index": 105,
+    "title": "langPopupSubtitle",
+    "english": "Between pole P and F', of the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પોલ P અને F′ વચ્ચે, અરીસાની"
+  },
+  {
+    "index": 106,
+    "title": "langPopupSubtitle",
+    "english": "Closer to Focus, behind the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસની નજીક, અરીસાની પાછળ"
+  },
+  {
+    "index": 107,
+    "title": "langPopupSubtitle",
+    "english": "Between Pole and Mirror, behind it",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પોલ અને અરીસા વચ્ચે, તેની પાછળ"
+  },
+  {
+    "index": 108,
+    "title": "langPopupSubtitle",
+    "english": "Nature of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબનો પ્રકાર"
+  },
+  {
+    "index": 109,
+    "title": "langPopupSubtitle",
+    "english": "Virtual, Erect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "આભાસી, ઊભું"
+  },
+  {
+    "index": 110,
+    "title": "langPopupSubtitle",
+    "english": "Size of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબનું કદ"
+  },
+  {
+    "index": 111,
+    "title": "langPopupSubtitle",
+    "english": "Highly diminished, Point size",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અત્યંત નાનું, બિંદુ કદ"
+  },
+  {
+    "index": 112,
+    "title": "langPopupSubtitle",
+    "english": "Diminished",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "નાનું"
+  },
+  {
+    "index": 113,
+    "title": "langPopupSubtitle",
+    "english": "Slightly larger",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "થોડું મોટું"
+  },
+  {
+    "index": 114,
+    "title": "langPopupSubtitle",
+    "english": "Orientation",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "દિશા"
+  },
+  {
+    "index": 115,
+    "title": "langPopupSubtitle",
+    "english": "Upright",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊભું"
+  },
+  {
+    "index": 116,
+    "title": "langPopupSubtitle",
+    "english": "S. No",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અ.નં"
+  },
+  {
+    "index": 117,
+    "title": "Centre of Curvature(C)",
+    "english": "Centre of Curvature(C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વક્રતા કેન્દ્ર (C)"
+  },
+  {
+    "index": 118,
+    "title": "Next",
+    "english": "Next",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "આગલું"
+  },
+    {
+        "index": 119,
+        "title": "select at F From the drop down menu",
+        "english": "Activity 2",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "પ્રવૃ િત્ત 2"
+    },
+    {
+        "index": 120,
+        "title": "Between Pole",
+        "english": "Activity 1",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "પ્રવૃિત્તિ 1",
+        "gujarati": "પ્રવૃ િત્ત 1"
+    },
+  {
+    "index": 121,
+    "title": "Play",
+    "english": "Play",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્લે"
+  },
+  {
+    "index": 122,
+    "title": "Summary",
+    "english": "    Summary",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "    સારાંશ"
+  },
+  {
+    "index": 123,
+    "title": "select at F",
+    "english": "● <indent=2em>A <b>convex mirror</b> is a spherical mirror with its  <b>mouth.</b> It plays a key role in both <b>reflecting surface curved outward,</b>like the back of a spoon.</indent>\n● <indent=2em>It <b>causes divergence</b> of reflected rays, meaning they spread out after reflection.</indent>\n● <indent=2em>The reflected rays appear to come from a point behind the mirror, forming a virtual image.</indent>\n● <indent=2em>Images formed by a convex mirror are always <b>virtual, erect, and diminished,</b> no matter where the object is placed.</indent>\n● <indent=2em>Since the image is formed behind the mirror, it cannot be projected on a screen.</indent>\n● <indent=2em>The image moves closer to the focus as the object moves farther from the mirror.</indent>\n● <indent=2em>Ray diagrams are used to understand the behaviour of light rays and image formation.</indent>\n● <indent=2em>Convex mirrors have a <b>wider field of view</b> because they reflect light from a larger area. Due to this property, they are commonly used as <b>rear-view mirrors</b> in vehicles.</indent>",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "● <indent=2em>બહિગોળ અરીસો એ ગોળીય અરીસો છે જેની પરાવર્તિત સપાટી ચમચીના પાછળના ભાગની જેમ બહારની તરફ વળેલી હોય છે.</indent>\n● <indent=2em>તે પરાવર્તિત કિરણોના અપસરણનું કારણ બને છે, એટલે કે તે પરાવર્તન પછી ફેલાય છે.</indent>\n● <indent=2em>પરાવર્તિત કિરણો અરીસાની પાછળના બિંદુથી આવતા દેખાય છે, જે એક આભાસી પ્રતિબિંબ રચે છે.</indent>\n● <indent=2em>બહિગોળ અરીસા વડે રચાયેલું પ્રતિબિંબ હંમેશા આભાસી, સીધું અને નાનું હોય છે, પછી ભલે તે વસ્તુ ક્યાં પણ મૂકવામાં આવે.</indent>\n● <indent=2em>પ્રતિબિંબ અરીસાની પાછળ બનતું હોવાથી, તેને પડદા પર પ્રક્ષેપિત કરી શકાતું નથી.</indent>\n● <indent=2em>જેમ જેમ વસ્તુ અરીસાથી દૂર જાય છે તેમ તેમ પ્રતિબિંબ કેન્દ્રની નજીક જાય છે.</indent>\n● <indent=2em>પ્રકાશના કિરણોની પ્રકૃતિ અને પ્રતિબિંબની રચનાને સમજવા માટે કિરણાકૃતિનો ઉપયોગ થાય છે.</indent>\n● <indent=2em>બહિગોળ અરીસાનો દૃશ્યક્ષેત્ર વિશાળ હોય છે કારણ કે તે મોટા વિસ્તારમાંથી પ્રકાશને પરાવર્તિત કરે છે. આ ગુણધર્મને કારણે, તે સામાન્ય રીતે વાહનોમાં પાછળના દૃશ્યક્ષેત્રના અરીસા તરીકે ઉપયોગમાં લેવાય છે.</indent>"
+  },
+  {
+    "index": 124,
+    "title": "Introduction content",
+    "english": "",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 125,
+    "title": "Summary Content",
+    "english": "● <indent=2em>Convex mirrors always form virtual, diminished, upright images</indent>\n● <indent=2em>Images appear behind the mirror</indent>\n● <indent=2em>These are used in vehicle mirrors, ATM security, and hallway surveillance</indent>\n● <indent=2em>Other applications include -shop security mirrors, street intersection mirrors, etc.</indent>",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "● <indent=2em>બહિગોળ અરીસો હંમેશા આભાસી, નાનું, સીધું પ્રતિબિંબ રચે છે.</indent>\n● <indent=2em>અરીસાની પાછળ પ્રતિબિંબ દેખાય છે.</indent>\n● <indent=2em>આનો ઉપયોગ વાહનના અરીસા, ATM સુરક્ષા અને હૉલવે સર્વેલન્સમાં થાય છે.</indent>\n● <indent=2em>અન્ય ઉપયોગોમાં દુકાનની સુરક્ષા માટેના અરીસાઓ, રસ્તા પર ટ્રાફિક માટેના અરીસાઓ વગેરેનો સમાવેશ થાય છે.</indent>"
+  },
+  {
+    "index": 126,
+    "title": "Real and Erect",
+    "english": "Real and Erect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વાસ્તવિક અને સીધુ"
+  },
+  {
+    "index": 127,
+    "title": "Inverted and Magnified",
+    "english": "Inverted and Magnified",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊલટું અને મોટું"
+  },
+  {
+    "index": 128,
+    "title": "At the focal point",
+    "english": "At the focal point",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કેન્દ્રબિંદુ પર"
+  },
+  {
+    "index": 129,
+    "title": "At infinity",
+    "english": "At infinity",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અનંત સમયે"
+  },
+  {
+    "index": 130,
+    "title": "",
+    "english": "",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ટેલિસ્કોપ"
+  },
+  {
+    "index": 131,
+    "title": "Introduction",
+    "english": "Introduction",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પરિચય"
+  },
+  {
+    "index": 132,
+    "title": "Side-view mirror of a car",
+    "english": "Side-view mirror of a car",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કારની બાજુનું દ્રશ્ય જોવા માટેનો અરીસો "
+  },
+  [
+  {
+    "index": 133,
+    "title": "Distance-Time Graph Introduction Hook",
+    "english": "Imagine you're watching a race—but instead of cheering from the sidelines, you're tracking every move on paper.\nCan a simple line reveal how fast someone ran or when they stopped to catch their breath?",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 134,
+    "title": "Introduction OST",
+    "english": "* Graphs help us show data in a simple visual form. A distance-time graph is a pictorial representation of motion of an object.\n\n* It shows distance covered by an object with respect to time.\n\n* Time is shown on the x-axis and distance on the y-axis, starting from the origin (O).\n\n* We choose a suitable scale so that all values fit neatly on the graph.\n\n* Each pair of distance and time values is plotted as a point, and the points are joined to show the object’s motion.\n\n* The steepness (slope) of the graph tells us the speed of the object.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 135,
+    "title": "Label X-Axis",
+    "english": "A horizontal line on the graph that represents time, usually measured in seconds, minutes, or hours.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 136,
+    "title": "Label Y-Axis",
+    "english": "A vertical line on the graph that shows the distance covered by an object, usually measured in metres or kilometres.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 137,
+    "title": "Label Origin",
+    "english": "The point where the x-axis and y-axis meet; it represents the starting position at time zero and distance zero.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 138,
+    "title": "Activity OST1",
+    "english": "From points A to B, the car is moving forward with a constant speed. The graph is a straight line with a slope.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 139,
+    "title": "Activity OST2",
+    "english": "From points B to C, the car is at rest. The graph is a straight line parallel to the x-axis.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 140,
+    "title": "Activity OST3",
+    "english": "From points C to D, the car is moving forward; however, the speed is not constant. The graph shows a curved line.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 141,
+    "title": "Quiz Q1",
+    "english": "The graph shows the motion of a car. The straight line suggests that _____",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 142,
+    "title": "Quiz Q1 Option A",
+    "english": "The car is not moving at all",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 143,
+    "title": "Quiz Q1 Option B",
+    "english": "The car is moving with a changing speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 144,
+    "title": "Quiz Q1 Option C",
+    "english": "The car is moving with constant speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 145,
+    "title": "Quiz Q1 Correct Feedback",
+    "english": "Correct! A straight line on a distance-time graph indicates uniform motion, meaning the object is moving with constant speed.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 146,
+    "title": "Quiz Q1 Incorrect Feedback",
+    "english": "Incorrect! A straight line means constant speed. If the speed was changing or the object was at rest, the graph would not be a straight line.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 147,
+    "title": "Quiz Q2",
+    "english": "The graph shows the motion of a car. The straight line parallel to x-axis suggests that _____",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 148,
+    "title": "Quiz Q2 Option A",
+    "english": "The car is not moving at all",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 149,
+    "title": "Quiz Q2 Option B",
+    "english": "The car is moving with a changing speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 150,
+    "title": "Quiz Q2 Option C",
+    "english": "The car is moving with constant speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 151,
+    "title": "Quiz Q2 Correct Feedback",
+    "english": "Correct! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 152,
+    "title": "Quiz Q2 Incorrect Feedback",
+    "english": "Incorrect! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 153,
+    "title": "Summary OST",
+    "english": "* A distance-time graph helps us understand how far something has moved over time.\n\n* Time is shown on the x-axis, and distance is on the y-axis.\n\n* A straight-line graph with a positive slope indicates that the object is moving at a constant speed.\n\n* If the line is curved or uneven, the speed is changing.\n\n* A straight line parallel to the x-axis indicates the object is at rest.\n\n* Choosing the right scale on the graph is like selecting the right zoom level on a map—it helps us see the journey clearly without confusion.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  }
+]
+  ]
+}

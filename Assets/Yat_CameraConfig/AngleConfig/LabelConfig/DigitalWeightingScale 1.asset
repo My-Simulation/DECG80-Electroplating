@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad11049850ce06345a09805f57cee147, type: 3}
+  m_Name: DigitalWeightingScale 1
+  m_EditorClassIdentifier: 
+  zoomValue: 19
+  horizontalValue: 90
+  verticalValue: 25
+  desiredPanValue: {x: 1.4, y: 0, z: 0}
+  zoomDampening: 4
+  rotationDampening: 1
+  panDampening: 8
+  zoomRate: 5
+  minZoom: 18
+  maxZoom: 20
+  isUseHorizontalLimit: 1
+  minHorizontalValue: 80
+  maxHorizontalValue: 100
+  useVLimit: 1
+  minVerticalValue: 20
+  maxVerticalValue: 35
