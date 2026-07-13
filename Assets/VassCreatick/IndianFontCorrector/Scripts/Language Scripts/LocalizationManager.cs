@@ -1,4 +1,6 @@
-﻿using UnityEngine;
+﻿
+
+using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -62,30 +64,399 @@ public class LocalizationManager : MonoBehaviour
         LoadJsonData();
         BuildLookupDictionary();
         DiscoverAndAttachReplacers();
-        ApplyLanguageToAll(currentLanguage);
+
+        // Check URL parameters for language selection
+#if UNITY_WEBGL && !UNITY_EDITOR
+        string url = Application.absoluteURL;
+        Dictionary<string, string> parameters = GetQueryParameters(url);
+        
+        // 1. Process ?Langs= parameter to determine which buttons should be visible
+        // We capture this into a HashSet of enabled button indices
+        HashSet<int> enabledButtonIndices = new HashSet<int>();
+        enabledButtonIndices.Add(0); // English (index 0) is COMPULSORY and always enabled
+        
+        bool hasLangsParam = false;
+        string langsValue = null;
+        
+        // Support case-insensitive parameter keys: Langs, langs, LANGS
+        foreach (var kvp in parameters)
+        {
+            if (kvp.Key.Equals("langs", StringComparison.OrdinalIgnoreCase))
+            {
+                hasLangsParam = true;
+                langsValue = kvp.Value;
+                break;
+            }
+        }
+
+        if (hasLangsParam && !string.IsNullOrEmpty(langsValue))
+        {
+            string[] requestedLangs = langsValue.Split(',');
+            bool foundValidLang = false;
+            
+            foreach (string rl in requestedLangs)
+            {
+                Language? detectedLang = GetLanguageFromCode(rl.Trim());
+                if (detectedLang.HasValue)
+                {
+                    int index = LanguageToDropdownIndex(detectedLang.Value);
+                    enabledButtonIndices.Add(index);
+                    foundValidLang = true;
+                }
+            }
+
+            // If ?Langs was provided but contained NO valid language codes (e.g. ?Langs=xyz), 
+            // fallback to enabling all buttons.
+            if (!foundValidLang)
+            {
+                enabledButtonIndices.Add(1); // Gujarati
+                enabledButtonIndices.Add(2); // Hindi
+                enabledButtonIndices.Add(3); // Marathi
+                enabledButtonIndices.Add(4); // Telugu
+            }
+        }
+        else
+        {
+            // If ?Langs was not provided at all, fallback to enabling all buttons
+            enabledButtonIndices.Add(1); // Gujarati
+            enabledButtonIndices.Add(2); // Hindi
+            enabledButtonIndices.Add(3); // Marathi
+            enabledButtonIndices.Add(4); // Telugu
+        }
+
+        // Apply visibility to LangButtons based on enabledButtonIndices
+        if (LangButtons != null)
+        {
+            for (int i = 0; i < LangButtons.Length; i++)
+            {
+                if (LangButtons[i] != null)
+                {
+                    bool isEnabled = enabledButtonIndices.Contains(i);
+                    LangButtons[i].gameObject.SetActive(isEnabled);
+                }
+            }
+        }
+
+        // 2. Process ?lan= parameter for default language
+        bool languageSet = false;
+        string defaultLangCode = null;
+
+        // Check for 'lan' or 'lang' parameter (case-insensitive keys)
+        foreach (var kvp in parameters)
+        {
+            if (kvp.Key.Equals("lan", StringComparison.OrdinalIgnoreCase) || 
+                kvp.Key.Equals("lang", StringComparison.OrdinalIgnoreCase))
+            {
+                defaultLangCode = kvp.Value;
+                break;
+            }
+        }
+
+        if (!string.IsNullOrEmpty(defaultLangCode))
+        {
+            Language? detectedLang = GetLanguageFromCode(defaultLangCode);
+            if (detectedLang.HasValue)
+            {
+                int detectedIndex = LanguageToDropdownIndex(detectedLang.Value);
+                
+                // VALIDATION: Only set this language if its button is enabled!
+                // (e.g. if ?Langs=gu&lan=hi, Hindi is not enabled, fallback to English)
+                if (enabledButtonIndices.Contains(detectedIndex))
+                {
+                    SetLanguageFromParam(detectedLang.Value);
+                    languageSet = true;
+                }
+                else
+                {
+                    Debug.LogWarning($"LocalizationManager: Requested lan={defaultLangCode} is not in the allowed Langs list! Falling back to English.");
+                }
+            }
+        }
+        
+        // Default to English if no valid language parameter was found, or if it wasn't in the allowed Langs
+        if (!languageSet)
+        {
+            SetLanguageFromParam(Language.English);
+        }
+#else
+        // In Editor or non-WebGL builds, default to English
+        SetLanguageFromParam(Language.English);
+#endif
+
         StartCoroutine(MonitorRegisteredReplacers());
+    }
+
+    /// <summary>
+    /// Parse URL query parameters and return as a dictionary
+    /// </summary>
+    private Dictionary<string, string> GetQueryParameters(string url)
+    {
+        Dictionary<string, string> parameters = new Dictionary<string, string>();
+        int queryStart = url.IndexOf('?');
+        if (queryStart != -1)
+        {
+            string query = url.Substring(queryStart + 1);
+            string[] pairs = query.Split('&');
+            foreach (string pair in pairs)
+            {
+                string[] keyValue = pair.Split('=');
+                if (keyValue.Length == 2)
+                {
+                    parameters[keyValue[0]] = keyValue[1];
+                }
+            }
+        }
+        return parameters;
+    }
+
+    /// <summary>
+    /// Get Language enum from short code
+    /// </summary>
+    private Language? GetLanguageFromCode(string code)
+    {
+        if (string.IsNullOrEmpty(code)) return null;
+
+        switch (code.ToLower())
+        {
+            case "en":
+                return Language.English;
+
+            case "gu":
+                return Language.Gujrathi;
+
+            case "hi":
+                return Language.Hindi;
+
+            case "mr":
+                return Language.Marathi;
+
+            case "te":
+                return Language.Telugu;
+
+            default:
+                return null;
+        }
+    }
+
+    /// <summary>
+    /// Set language from URL parameter (called during Start)
+    /// </summary>
+    private void SetLanguageFromParam(Language lang)
+    {
+        Debug.Log($"LocalizationManager: Setting language from param: {lang}");
+        currentLanguage = lang;
+
+        if (LanguageController.instance != null)
+        {
+            LanguageController.instance.Language = lang;
+            LanguageController.instance.ChangeLanguage = true;
+        }
+
+        ApplyLanguageToAll(lang);
+
+        // isEnglishLanguageSelected = lang == Language.English;
+
+        // Update ActiveLanguage string and UI button mappings
+        int buttonUiIndex = -1;
+        switch (lang)
+        {
+            case Language.English:
+                ActiveLanguage = "English";
+                buttonUiIndex = 0;
+                break;
+
+            case Language.Gujrathi:
+                ActiveLanguage = "Gujarati";
+                buttonUiIndex = 1;
+                break;
+
+            case Language.Hindi:
+                ActiveLanguage = "Hindi";
+                buttonUiIndex = 2;
+                break;
+
+            case Language.Marathi:
+                ActiveLanguage = "Marathi";
+                buttonUiIndex = 3;
+                break;
+
+            case Language.Telugu:
+                ActiveLanguage = "Telugu";
+                buttonUiIndex = 4;
+                break;
+        }
+
+        // Set audio and update UI
+        SetAudioForLanguage(lang);
+        UpdateLanguageButtonUI(buttonUiIndex);
+        UpdateHeadingLanguageText(lang);
+        Menu_AMD.Instance.OnLanguageChanged();
+        LanguagePanel.SetActive(false);
+        FadeScreen?.SetActive(false);
+        arrowLanguage.transform.rotation = Quaternion.Euler(180, 0, 0);
+        isOn = true;
+
+    }
+
+    // public TMP_Text HeadingLangText;
+    [SerializeField] public GameObject arrowLanguage;
+    [SerializeField] public GameObject FadeScreen;
+
+    public GameObject LanguagePanel;
+    bool isOn = true;
+
+    public void OnLanguageButton()
+    {
+        if (isOn)
+        {
+            LanguagePanel.SetActive(true);
+            FadeScreen.SetActive(true);
+            arrowLanguage.transform.rotation = Quaternion.Euler(0, 0, 0);
+            isOn = false;
+        }
+        else
+        {
+            LanguagePanel.SetActive(false);
+            FadeScreen?.SetActive(false);
+            arrowLanguage.transform.rotation = Quaternion.Euler(180, 0, 0);
+            isOn = true;
+        }
+    }
+    /// <summary>
+    /// Set audio clips based on selected language
+    /// </summary>
+    private void SetAudioForLanguage(Language lang)
+    {
+        if (AudioManager_AMD.instance == null)
+        {
+            Debug.LogError("LocalizationManager: AudioManager_SUM.instance is NULL! Audio cannot be changed.");
+            return;
+        }
+
+        Debug.Log($"LocalizationManager: Changing audio to: {lang}");
+        switch (lang)
+        {
+            case Language.English:
+                AudioManager_AMD.instance.SetAudiosToEnglish();
+                break;
+
+            case Language.Gujrathi:
+                AudioManager_AMD.instance.SetAudiosToGujarati();
+                break;
+
+            case Language.Hindi:
+                AudioManager_AMD.instance.SetAudiosToHindi();
+                break;
+
+            case Language.Marathi:
+                AudioManager_AMD.instance.SetAudiosToMarathi();
+                break;
+
+            case Language.Telugu:
+                AudioManager_AMD.instance.SetAudiosToTelugu();
+                break;
+        }
+    }
+
+    /// <summary>
+    /// Update language button UI (first button = English, second button = Gujarati)
+    /// </summary>
+    private void UpdateLanguageButtonUI(int selectedIndex)
+    {
+        if (LangButtons == null || LangButtons.Length == 0)
+        {
+            Debug.LogWarning("LocalizationManager: LangButtons array is empty or null.");
+            return;
+        }
+
+        if (ButtonSprites == null || ButtonSprites.Length < 2)
+        {
+            Debug.LogWarning("LocalizationManager: ButtonSprites array is missing selection sprites.");
+            return;
+        }
+
+        Debug.Log($"LocalizationManager: Updating Button UI, target index: {selectedIndex}");
+
+        // Reset all buttons to unselected state (index 0 of ButtonSprites)
+        for (int i = 0; i < LangButtons.Length; i++)
+        {
+            if (LangButtons[i] != null)
+            {
+                LangButtons[i].GetComponent<Image>().sprite = ButtonSprites[0];
+            }
+        }
+
+        // Set selected button (index 1 of ButtonSprites)
+        // Note: For Gujarati, the index might be 4 in the enum/dropdown but 1 in the buttons array if only 2 buttons exist.
+        // We should try to find the button that was actually clicked or use the mapped index.
+        if (selectedIndex >= 0 && selectedIndex < LangButtons.Length && LangButtons[selectedIndex] != null)
+        {
+            LangButtons[selectedIndex].GetComponent<Image>().sprite = ButtonSprites[1];
+        }
+    }
+
+    /// <summary>
+    /// Update heading language text based on selected language
+    /// </summary>
+    private void UpdateHeadingLanguageText(Language lang)
+    {
+        if (HeadingLangText == null)
+        {
+            Debug.LogWarning("LocalizationManager: HeadingLangText reference is missing!");
+            return;
+        }
+
+        Debug.Log($"LocalizationManager: Updating Heading Text for: {lang}");
+
+        switch (lang)
+        {
+            case Language.English:
+                HeadingLangText.text = "English";
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("TamilFont/Duplicate_Poppins-SemiBold SDF");
+                break;
+
+            case Language.Gujrathi:
+                HeadingLangText.text = "ગુજરાતી";
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("GujrathiFonts/NotoSansGujarati-Bold SDF");
+                break;
+
+            case Language.Hindi:
+                HeadingLangText.text = "हिंदी";
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Semi Bold");
+                break;
+
+            case Language.Marathi:
+                HeadingLangText.text = "मराठी";
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Semi Bold");
+                break;
+
+            case Language.Telugu:
+                HeadingLangText.text = "తెలుగు";
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("TamilFont/Duplicate_Poppins-SemiBold SDF");
+                break;
+        }
     }
 
     #region JSON Loading & Lookup
 
     private void Update()
     {
-       /* if (HeadingLangText != null)
-        {
-            // HeadingLangText.text = ActiveLanguage == "English" ? "English" : "Gujarati";
-            if (ActiveLanguage == "English")
-            {
-                HeadingLangText.text = "English";
-            }
-            else if (ActiveLanguage == "Gujarati")
-            {
-                HeadingLangText.text = "ગુજરાતી";
-            }
-            else
-            {
-                Debug.Log("No language selected");
-            }
-        } */
+        /* if (HeadingLangText != null)
+         {
+             // HeadingLangText.text = ActiveLanguage == "English" ? "English" : "Gujarati";
+             if (ActiveLanguage == "English")
+             {
+                 HeadingLangText.text = "English";
+             }
+             else if (ActiveLanguage == "Gujarati")
+             {
+                 HeadingLangText.text = "ગુજરાતી";
+             }
+             else
+             {
+                 Debug.Log("No language selected");
+             }
+         } */
     }
     private void LoadJsonData()
     {
@@ -261,6 +632,14 @@ public class LocalizationManager : MonoBehaviour
         {
             if (t == null || t.gameObject == null) continue;
             if (!t.gameObject.scene.isLoaded) continue;
+
+            // SKIP the heading lang text object if it's assigned
+            if (HeadingLangText != null && t == HeadingLangText)
+            {
+                Debug.Log($"LocalizationManager: Skipping localization for HeadingLangText component: {t.gameObject.name}");
+                continue;
+            }
+
             if (t.gameObject.CompareTag("Non_LocalisezText"))
             {
                 Debug.Log($"Skipping localization for TMP_Text with tag 'Non_LocalisezText' on GameObject: {t.gameObject.name}");
@@ -362,10 +741,10 @@ public class LocalizationManager : MonoBehaviour
         switch (lang)
         {
             case Language.English: return 0;
-            case Language.Hindi: return 1;
-            case Language.Marathi: return 2;
-            case Language.Telugu: return 3;
-            case Language.Gujrathi: return 4;
+            case Language.Gujrathi: return 1;
+            case Language.Hindi: return 2;
+            case Language.Marathi: return 3;
+            case Language.Telugu: return 4;
             default: return 0;
         }
     }
@@ -376,10 +755,10 @@ public class LocalizationManager : MonoBehaviour
         switch (index)
         {
             case 0: newLang = Language.English; break;
-            case 1: newLang = Language.Hindi; break;
-            case 2: newLang = Language.Marathi; break;
-            case 3: newLang = Language.Telugu; break;
-            case 4: newLang = Language.Gujrathi; break;
+            case 1: newLang = Language.Gujrathi; break;
+            case 2: newLang = Language.Hindi; break;
+            case 3: newLang = Language.Marathi; break;
+            case 4: newLang = Language.Telugu; break;
             default:
                 Debug.LogError($"Invalid language index {index} selected.");
                 return;
@@ -395,74 +774,44 @@ public class LocalizationManager : MonoBehaviour
 
         ApplyLanguageToAll(newLang);
 
+        //LocalizedDropdown[] allDropdowns =
+        //    FindObjectsOfType<LocalizedDropdown>(true);
+
+        //foreach (var drop in allDropdowns)
+        //{
+        //    drop.RefreshDropdown();
+        //}
+
+
+
         // Re-apply + verify loop (stronger)
         StartCoroutine(MultipleReapplies(newLang, 3, 0.15f));
         StartCoroutine(VerifyAllReplaced(newLang));
 
         isEnglishLanguageSelected = newLang == Language.English;
 
-        if (Menu_AMD.Instance != null && Menu_AMD.Instance.Arrow != null)
-            Menu_AMD.Instance.Arrow.transform.localRotation = Quaternion.Euler(0, 0, 180);
+        //  if (MenuController.instance != null && MenuController.instance.Arrow != null)
+        // MenuController_SUM.Instance.Arrow.transform.localRotation = Quaternion.Euler(0, 0, 180);
 
+        // Update ActiveLanguage string for other scripts that might use it
         switch (newLang)
         {
-            case Language.English:
-                ActiveLanguage = "English";
-                if (AudioManager.instance != null) AudioManager.instance.SetAudiosToEnglish();
-                if (LangButtons.Length > 0 && LangButtons[0] != null) LangButtons[0].GetComponent<Image>().sprite = ButtonSprites[1];
-                if (LangButtons.Length > 1 && LangButtons[1] != null) LangButtons[1].GetComponent<Image>().sprite = ButtonSprites[0];
-                break;
-
-            case Language.Gujrathi:
-                ActiveLanguage = "Gujarati";
-                if (AudioManager.instance != null) AudioManager.instance.SetAudiosToGujarati();
-                if (LangButtons.Length > 0 && LangButtons[0] != null) LangButtons[0].GetComponent<Image>().sprite = ButtonSprites[0];
-                if (LangButtons.Length > 1 && LangButtons[1] != null) LangButtons[1].GetComponent<Image>().sprite = ButtonSprites[1];
-                break;
-
-            case Language.Hindi:
-                ActiveLanguage = "Hindi";
-                if (AudioManager.instance != null) AudioManager.instance.SetAudiosToEnglish();
-                break;
-
-            case Language.Marathi:
-                ActiveLanguage = "Marathi";
-                if (AudioManager.instance != null) AudioManager.instance.SetAudiosToEnglish();
-                break;
-
-            case Language.Telugu:
-                ActiveLanguage = "Telugu";
-                if (AudioManager.instance != null) AudioManager.instance.SetAudiosToEnglish();
-                break;
+            case Language.English: ActiveLanguage = "English"; break;
+            case Language.Gujrathi: ActiveLanguage = "Gujarati"; break;
+            case Language.Hindi: ActiveLanguage = "Hindi"; break;
+            case Language.Marathi: ActiveLanguage = "Marathi"; break;
+            case Language.Telugu: ActiveLanguage = "Telugu"; break;
         }
 
-        //if (BuccalActivityManager.instance.isHookActivity)
-        //{
-        //    BuccalActivityManager.instance.CallHookActivity();
-        //}
-        //else
-        //{
-        //    ConvexMirrorActivityManager.instance.PlayActivityModeAudio();
-        //}
-
-        if (HeadingLangText != null)
-        {
-            // HeadingLangText.text = ActiveLanguage == "English" ? "English" : "Gujarati";
-            if (ActiveLanguage == "English")
-            {
-                HeadingLangText.text = "English";
-                HeadingLangText.font = (TMP_FontAsset)Resources.Load("TamilFont/Duplicate_Poppins-SemiBold SDF");
-            }
-            else if (ActiveLanguage == "Gujarati")
-            {
-                HeadingLangText.text = "ગુજરાતી";
-                HeadingLangText.font = (TMP_FontAsset)Resources.Load("GujrathiFonts/NotoSansGujarati-Bold SDF");
-            }
-            else
-            {
-                Debug.Log("No language selected");
-            }
-        }
+        // Use helper methods to update Audio, Button UI and Heading Text
+        SetAudioForLanguage(newLang);
+        UpdateLanguageButtonUI(index);
+        UpdateHeadingLanguageText(newLang);
+        Menu_AMD.Instance.OnLanguageChanged();
+        LanguagePanel.SetActive(false);
+        FadeScreen?.SetActive(false);
+        arrowLanguage.transform.rotation = Quaternion.Euler(180, 0, 0);
+        isOn = true;
     }
 
     private IEnumerator MultipleReapplies(Language targetLanguage, int count, float delay)

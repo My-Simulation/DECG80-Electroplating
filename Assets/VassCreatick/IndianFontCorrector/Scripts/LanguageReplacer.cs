@@ -41,6 +41,9 @@ public class LanguageReplacer : MonoBehaviour
     [HideInInspector] public string Convertedvalue = "";
     private bool initialized = false;
 
+    [Header("Font Control")]
+    public bool IgnoreFontChange = false;
+
     void Awake()
     {
         // Awake intentionally light
@@ -64,19 +67,23 @@ public class LanguageReplacer : MonoBehaviour
         _InputField = GetComponent<TMP_InputField>();
         _DropDown = GetComponent<TMP_Dropdown>();
 
-        
 
-        if(gameObject.CompareTag("Semi_Bold_Text"))
+        if (CompareTag("MenuButton"))
+            IgnoreFontChange = true;
+
+
+
+        if (gameObject.CompareTag("Semi_Bold_Text"))
         {
             English = (TMP_FontAsset)Resources.Load("TamilFont/Duplicate_Poppins-SemiBold SDF");
             Tamil = (TMP_FontAsset)Resources.Load("TamilFont/NotoSansTamil-Regular SDF");
-            Hindi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Regular SDF");
+            Hindi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Bold SDF");
             Telugu = (TMP_FontAsset)Resources.Load("TeluguFonts/NotoSansTelugu-Regular SDF");
             Kannada = (TMP_FontAsset)Resources.Load("KannadaFont/NotoSans Kannada Regular SDF");
             Malayalam = (TMP_FontAsset)Resources.Load("MalayalamFont/NotoSansMalayalam-Regular SDF");
             Bengali = (TMP_FontAsset)Resources.Load("BengaliFonts/NotoSansBengali-Regular SDF");
-            Gujrathi = (TMP_FontAsset)Resources.Load("GujrathiFonts/NotoSansGujarati-Bold SDF");
-            Marathi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Regular SDF");
+            Gujrathi = (TMP_FontAsset)Resources.Load("GujrathiFonts/NotoSansGujarati-SemiBold");
+            Marathi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Bold SDF");
         }
         else
         {
@@ -188,16 +195,85 @@ public class LanguageReplacer : MonoBehaviour
 
         LastDisplayedText = GetCurrentDisplayedText();
     }
+    // private float originalFontSize = -1;
+    //private void ApplyFontForLanguage(Language language)
+    //{
+    //    if (IgnoreFontChange) return;   // 🔥 IMPORTANT LINE
+    //    TMP_FontAsset fontToUse = GetFontForLanguage(language);
+
+    //    if (_Text != null && fontToUse != null) _Text.font = fontToUse;
+    //    if (_InputField != null && fontToUse != null) _InputField.fontAsset = fontToUse;
+    //    if (_DropDown != null && fontToUse != null)
+    //    {
+    //        if (_DropDown.captionText != null) _DropDown.captionText.font = fontToUse;
+    //        if (_DropDown.itemText != null) _DropDown.itemText.font = fontToUse;
+    //    }
+    //}
+    private float originalFontSize = -1;
 
     private void ApplyFontForLanguage(Language language)
     {
         TMP_FontAsset fontToUse = GetFontForLanguage(language);
-        if (_Text != null && fontToUse != null) _Text.font = fontToUse;
-        if (_InputField != null && fontToUse != null) _InputField.fontAsset = fontToUse;
-        if (_DropDown != null && fontToUse != null)
+
+        // Capture original size once
+        if (originalFontSize == -1)
         {
-            if (_DropDown.captionText != null) _DropDown.captionText.font = fontToUse;
-            if (_DropDown.itemText != null) _DropDown.itemText.font = fontToUse;
+            if (_Text != null)
+                originalFontSize = _Text.fontSize;
+            else if (_InputField != null && _InputField.textComponent != null)
+                originalFontSize = _InputField.textComponent.fontSize;
+            else if (_DropDown != null && _DropDown.captionText != null)
+                originalFontSize = _DropDown.captionText.fontSize;
+        }
+
+        // Default size
+        float targetFontSize = originalFontSize;
+
+        // Increase size for Hindi & Marathi
+        if (language == Language.Hindi || language == Language.Marathi)
+        {
+            targetFontSize += 3f;
+        }
+
+        // TEXT
+        if (_Text != null)
+        {
+            // Change font only if allowed
+            if (!IgnoreFontChange && fontToUse != null)
+                _Text.font = fontToUse;
+
+            // Always apply size
+            _Text.fontSize = targetFontSize;
+        }
+
+        // INPUT FIELD
+        if (_InputField != null)
+        {
+            if (!IgnoreFontChange && fontToUse != null)
+                _InputField.fontAsset = fontToUse;
+
+            if (_InputField.textComponent != null)
+                _InputField.textComponent.fontSize = targetFontSize;
+        }
+
+        // DROPDOWN
+        if (_DropDown != null)
+        {
+            if (_DropDown.captionText != null)
+            {
+                if (!IgnoreFontChange && fontToUse != null)
+                    _DropDown.captionText.font = fontToUse;
+
+                _DropDown.captionText.fontSize = targetFontSize;
+            }
+
+            if (_DropDown.itemText != null)
+            {
+                if (!IgnoreFontChange && fontToUse != null)
+                    _DropDown.itemText.font = fontToUse;
+
+                _DropDown.itemText.fontSize = targetFontSize;
+            }
         }
     }
 

@@ -1,9 +1,9 @@
-﻿{
+{
   "Items": [
     {
     "index": 1,
     "title": "title",
-    "english": "<b>Introduction </b> ",
+    "english": "<b>Introduction c </b> ",
     "hindi": "इंटरैक्टिव घड़ी का खेल",
     "marathi": "इंटरॅक्टिव घड्याळ खेळ",
     "telugu": "ఇంటరాక్టివ్ క్లాక్ గేమ్",
@@ -13,8 +13,8 @@
         "index": 2,
         "title": "rotateTitle",
         "english": "● <indent=2em>The process of depositing a layer of any desired metal on another material using electricity is called electroplating.</indent=2em><br>● <indent=2em>It is a useful process widely employed in industries to coat metal objects with a thin layer of another metal.</b></indent=2em><br>● <indent=2em>This coating provides desirable properties, such as corrosion resistance or improved appearance, that the original metal lacks.</b></indent=2em><br>● <indent=2em>Objects are coated with expensive metals like chromium, gold, silver, etc., to improve their durability, shine, and corrosion resistance.</indent=2em>",
-        "hindi": "कृपया अपना डिवाइस घुमाएँ",
-        "marathi": "कृपया आपले डिव्हाइस फिरवा",
+        "hindi": "● <indent=2em>किसी वांछित धातु की परत को विद्युत की सहायता से किसी अन्य पदार्थ पर निक्षेपित करने की प्रक्रिया को विद्युतलेपन कहते हैं।</indent=2em><br>● <indent=2em>यह एक उपयोगी प्रक्रिया है, जिसका व्यापक रूप से उद्योगों में धातु की वस्तुओं पर किसी अन्य धातु की पतली परत चढ़ाने के लिए उपयोग किया जाता है।</indent=2em><br>● <indent=2em>यह परत ऐसे वांछित गुण प्रदान करती है, जैसे संक्षारण से सुरक्षा या बेहतर दिखावट, जो मूल धातु में नहीं होते हैं।</indent=2em><br>● <indent=2em>वस्तुओं के टिकाऊपन, चमक और संक्षारण प्रतिरोध को बढ़ाने के लिए उन पर क्रोमियम, सोने, चाँदी आदि जैसी महँगी धातुओं की परत चढ़ाई जाती है।</indent=2em>",
+        "marathi": "● <indent=2em>विजेचा वापर करून कोणत्याही इच्छित धातूचा थर दुसऱ्या पदार्थावर चढवण्याच्या प्रक्रियेला विद्युत विलेपन असे म्हणतात.</indent=2em><br>● <indent=2em>ही एक उपयुक्त प्रक्रिया आहे जी उद्योगांमध्ये मोठ्या प्रमाणावर वापरली जाते, ज्याद्वारे धातूच्या वस्तूंवर दुसऱ्या धातूचा पातळ थर चढवला जातो. </indent=2em><br>● <indent=2em>या लेपनामुळे, मूळ धातूमध्ये नसलेली  गंजरोधकता किंवा आकर्षक बाह्य स्वरूप यांसारखे अपेक्षित गुणधर्म मिळतात.</indent=2em><br>● <indent=2em>वस्तूंवर क्रोमियम, सोने, चांदी इत्यादी महागड्या धातूंचे लेपन केले जाते, ज्यामुळे त्यांचा टिकाऊपणा, चमक आणि गंजरोधकता वाढते.</indent=2em>",
         "telugu": "దయచేసి మీ పరికరాన్ని తిప్పండి",
         "gujarati": "● <indent=2em>વિદ્યુતવહન દ્વારા કોઈ પદાર્થ પર કોઈ જરૂરી ધાતુનું આવરણ જમા કરવાની પ્રક્રિયાને ઈલેક્ટ્રૉપ્લેટિંગ કહે છે.</indent=2em><br>● <indent=2em>આ એક ઉપયોગી પ્રક્રિયા છે જેનો ઉદ્યોગોમાં ધાતુની વસ્તુઓ પર બીજી ધાતુનું પાતળું સ્તર ચડાવવા માટે તેનો ઉપયોગ કરવામાં આવે છે.</indent=2em><br>● <indent=2em>આ આવરણ મૂળ ધાતુમાં ન હોય તેવા જરૂરી ગુણધમો પૂરા પાડે છે, જેમ કે કાટ સામે રક્ષણ અથવા સારો દેખાવ.</indent=2em><br>● <indent=2em>પદાથોની મજબૂતી, ચમક અને ક્ષારણ સામે પ્રતિકારક શક્તિ વધારવા માટે તેના પર ક્રોમિયમ, સોનું, ચાંદી જેવી મોંઘી ધાતુઓનું આવરણ ચડાવવામાં આવે છે.</indent=2em>"
     },
@@ -22,8 +22,8 @@
         "index": 3,
         "title": "rotateMessage",
         "english": "● <indent=2em>Electroplating is the process of coating one metal over another using electricity.</indent><br>● <indent=2em>The anode supplies metal ions, while the cathode receives them, resulting in the formation of a metal coating. </indent><br>● <indent=2em>The applications of electroplating include protection (e.g., chrome-plated car parts to prevent rust), beautification (e.g., gold-plated jewellery for shine), and cost reduction (e.g., silver-plated cutlery instead of solid silver).</indent>",
-        "hindi": "यह गतिविधि लैंडस्केप मोड में सबसे अच्छी तरह अनुभव की जाती है।",
-        "marathi": "ही क्रियाकलाप लँडस्केप मोडमध्ये सर्वोत्तम अनुभवली जाते.",
+        "hindi": "● <indent=2em>विद्युतलेपन वह प्रक्रिया है जिसमें विद्युत की सहायता से एक धातु पर दूसरी धातु की परत चढ़ाई जाती है।</indent><br>● <indent=2em>ऐनोड धातु के आयन प्रदान करता है, जबकि कैथोड उन्हें ग्रहण करता है, जिससे धातु की परत बनती है।</indent><br>● <indent=2em>विद्युतलेपन के उपयोगों में सुरक्षा (जैसे जंग से बचाने के लिए क्रोमियम-लेपित वाहन के भाग), सौंदर्य (जैसे चमक के लिए सोना-लेपित आभूषण) तथा लागत में कमी (जैसे ठोस चाँदी के स्थान पर चाँदी-लेपित बर्तन) शामिल हैं।</indent>",
+        "marathi": "● <indent=2em>विजेचा वापर करून कोणत्याही इच्छित धातूचा थर दुसऱ्या पदार्थावर चढवण्याच्या प्रक्रियेला विद्युत विलेपन असे म्हणतात.</indent><br>● <indent=2em>या प्रक्रियेमध्ये धन अग्र  धातूचे आयन पुरवतो, तर ऋण अग्र  ते स्वीकारतो, ज्यामुळे धातूचे आवरण तयार होते.</indent><br>● <indent=2em>विद्युत विलेपनाचे उपयोग संरक्षण (उदा. गंज टाळण्यासाठी क्रोम-प्लेटेड कारचे भाग), सौंदर्यवर्धन (उदा. सोन्याचा मुलामा लावलेले दागिने) आणि खर्च कमी करणे (उदा. शुद्ध चांदीऐवजी सिल्व्हर-प्लेटेड कटलरी) यामध्ये होतात.</indent>",
         "telugu": "ఈ కార్యాచరణ ల్యాండ్‌స్కేప్ మోడ్‌లో ఉత్తమంగా అనుభవించబడుతుంది.",
         "gujarati": "● <indent=2em>ઈલેક્ટ્રૉપ્લેટિંગ એ વિદ્યુત વહનનો ઉપયોગ કરીને એક ધાતુ પર બીજી ધાતુનું આવરણ ચડાવવાની પ્રક્રિયા છે.</indent><br>● <indent=2em>એનોડ ધાતુના આયનો પૂરા પાડે છે, જ્યારે કેથોડ તેને મેળવે છે, જેના પરિણામે ધાતુનું આવરણ રચાય છે.</indent><br>● <indent=2em>ઈલેક્ટ્રૉપ્લેટિંગના ઉપયોગોમાં સુરક્ષા (દા.ત. કાટ અટકાવવા માટે કારના ભાગો પર ક્રોમિયમનું પ્લેટિંગ), સુશોભન (દા.ત. ચમક માટે સોનાનો ઢોળ ચડાવેલા આભૂષણો) અને ખર્ચમાં ઘટાડો (દા.ત. શુદ્ધ ચાંદીને બદલે સિલ્વર-પ્લેટેડ કટલરી) નો સમાવેશ થાય છે.</indent>"
     },
@@ -31,8 +31,8 @@
         "index": 4,
         "title": "loadingMessage",
         "english": "A new bicycle has shiny wheel rims. If these are accidentally scratched, the shiny coating comes off, revealing a not-so-shiny surface beneath.",
-        "hindi": "",
-        "marathi": "गेम लोड होत आहे...",
+        "hindi": "एक नई साइकिल के पहियों के रिम चमकदार होते हैं। यदि वे गलती से खरोंच दिए जाएँ, तो उनकी चमकदार परत हट जाती है और नीचे की कम चमकदार सतह दिखाई देने लगती है।",
+        "marathi": "नवीन घेतलेल्या सायकलला चमकदार चाकांचे रिम्स असतात. त्यावर जर चुकून ओरखडे पडले तर आतील चमकदार आवरण निघून जाते आणि त्या आवरणाखालचा कमी आकर्षक पृष्ठभाग दिसू लागतो. ",
         "telugu": "గేమ్ లోడ్ అవుతోంది...",
         "gujarati": "નવી સાઈકલના પૈડાંની રીમ ચમકતી હોય છે. જો તેના પર આકસ્મિક રીતે ઉઝરડો પડે તો આવરણ ઉતરી જાય છે અને તેની નીચેની સપાટી એટલી ચળકતી હોતી નથી."
     },
@@ -40,8 +40,8 @@
         "index": 5,
         "title": "closeGameTitle",
         "english": "Here, a metal has a coating of another metal. Do you wonder how a layer of one metal can be deposited on top of another?",
-        "hindi": "गेम बंद करें",
-        "marathi": "खेळ बंद करा",
+        "hindi": "यहाँ, एक धातु पर दूसरी धातु की परत चढ़ी होती है। क्या आप सोचते हैं कि एक धातु की परत दूसरी धातु के ऊपर कैसे निक्षेपित की जा सकती है?",
+        "marathi": "इथे एका धातूवर दुसऱ्या धातूचे आवरण आहे. एका धातूवर दुसऱ्या एका धातूचे आवरण कसे केले जाते याचे तुम्हाला आश्चर्य वाटते का?",
         "telugu": "గేమ్ మూసివేయండి",
         "gujarati": "અહીં, એક ધાતુની ઉપર બીજી ધાતુનું આવરણ ચડાવેલું હોય છે. શું તમને આશ્ચર્ય થાય છે કે એક ધાતુની સપાટી પર બીજી ધાતુનું આવરણ કેવી રીતે ચડાવવામાં આવે છે?"
     },
@@ -58,8 +58,8 @@
         "index": 7,
         "title": "setClockTo",
         "english": "Battery",
-        "hindi": "घड़ी को इस पर सेट करें:",
-        "marathi": "घड्याळ येथे सेट करा:",
+        "hindi": "बैटरी",
+        "marathi": "बॅटरी",
         "telugu": "గడియారాన్ని దీనికి సెట్ చేయండి:",
         "gujarati": "બેટરી"
     },
@@ -67,8 +67,8 @@
         "index": 8,
         "title": "howToPlayTitle",
         "english": "Copper plate",
-        "hindi": "कैसे खेलें",
-        "marathi": "कसे खेळायचे",
+        "hindi": "कॉपर प्लेट",
+        "marathi": "तांब्याची प्लेट",
         "telugu": "ఎలా ఆడాలి",
         "gujarati": "તાંબાની પ્લેટ"
     },
@@ -76,8 +76,8 @@
         "index": 9,
         "title": "clockTitle",
         "english": "Iron spoon",
-        "hindi": "इंटरैक्टिव घड़ी",
-        "marathi": "इंटरॅक्टिव घड्याळ",
+        "hindi": "लोहे की चम्मच",
+        "marathi": "लोखंडी चमचा",
         "telugu": "ఇంటరాక్టివ్ క్లాక్",
         "gujarati": "લોખંડની ચમચી"
     },
@@ -85,8 +85,8 @@
         "index": 10,
         "title": "clockDescription",
         "english": "Copper sulphate solution",
-        "hindi": "समय निर्धारित करने के लिए सुइयों को घुमाएँ",
-        "marathi": "वेळ सेट करण्यासाठी काटे हलवा",
+        "hindi": "कॉपर सल्फेट विलयन",
+        "marathi": "कॉपर सल्फेटचे द्रावण",
         "telugu": "సమయాన్ని సెట్ చేయడానికి ముల్లులను కదిలించండి",
         "gujarati": "કૉપર સલ્ફેટનું દ્રાવણ"
     },
@@ -94,8 +94,8 @@
         "index": 11,
         "title": "checkButton",
         "english": "Click next to learn more.",
-        "hindi": "जाँचें",
-        "marathi": "तपासा",
+        "hindi": "अधिक जानने के लिए नेक्स्ट पर क्लिक करें।",
+        "marathi": "अधिक जाणून घेण्यासाठी पुढील या बटणावर क्लिक करा.",
         "telugu": "తనిఖీ చేయండి",
         "gujarati": "વધુ જાણવા માટે આગલું પર ક્લિક કરો."
     },
@@ -112,8 +112,8 @@
     "index": 13,
     "title": "feedbackCorrect",
     "english": "Experiment",
-    "hindi": "🎉 बहुत बढ़िया काम!",
-    "marathi": "🎉 उत्कृष्ट कार्य!",
+    "hindi": "प्रयोग",
+    "marathi": "प्रयोग",
     "telugu": "🎉 అద్భుతమైన పని!",
     "gujarati": "પ્રયોગ"
   },
@@ -121,8 +121,8 @@
         "index": 14,
         "title": "feedbackIncorrect",
         "english": "Supplies the electric current required for the reaction to start.",
-        "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
-        "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+        "hindi": "अभिक्रिया को प्रारंभ करने के लिए आवश्यक विद्युत धारा प्रदान करती है।",
+        "marathi": "ही प्रक्रिया सुरू होण्यासाठी बॅटरी आवश्यक विद्युत प्रवाह पुरवते.",
         "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
         "gujarati": "પ્રક્રિયા શરૂ કરવા માટે જરૂરી વિદ્યુતપ્રવાહ પૂરો પાડે છે."
     },
@@ -130,8 +130,8 @@
         "index": 15,
         "title": "feedbackIncorrectAMPM",
         "english": "Connected to the positive terminal of the battery. It releases copper ions into the solution and acts as the anode.",
-        "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
-        "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+        "hindi": "इसे बैटरी के धन टर्मिनल से जोड़ा जाता है। यह विलयन में कॉपर के आयन छोड़ती है और ऐनोड के रूप में कार्य करती है।",
+        "marathi": "तांब्याची प्लेट बॅटरीच्या धन ध्रुवाला जोडलेली असते. ती कॉपर सल्फेट द्रावणामध्ये तांब्याचे आयन सोडते आणि धन अग्र म्हणून कार्य करते.",
         "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
         "gujarati": "બેટરીના ધન ધ્રુુવ સાથે જોડાયેલ છે. તે દ્રાવણમાં કૉપરના આયનો મુક્ત કરે છે અને એનોડ તરીકે વર્તે છે."
     },
@@ -139,8 +139,8 @@
         "index": 16,
         "title": "timeOfDayMorning",
         "english": "It’s connected to the battery’s negative terminal and acts as the cathode.",
-        "hindi": "सुबह",
-        "marathi": "सकाळ",
+        "hindi": "इसे बैटरी के ऋण टर्मिनल से जोड़ा जाता है और यह कैथोड के रूप में कार्य करता है।",
+        "marathi": "तो बॅटरीच्या ऋण ध्रुवाला जोडलेला असतो आणि ऋण टर्मिनल म्हणून कार्य करतो.",
         "telugu": "ఉదయం",
         "gujarati": "તે બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલ છે અને કેથોડ તરીકે વર્તે છે."
     },
@@ -148,8 +148,8 @@
         "index": 17,
         "title": "timeOfDayAfternoon",
         "english": "Prepared by adding 2 tablespoons of copper sulphate and a few drops of sulphuric acid to distilled water. This solution conducts electricity and carries copper ions.",
-        "hindi": "दोपहर",
-        "marathi": "दुपार",
+        "hindi": "इसे आसुत जल में कॉपर सल्फेट के 2 चम्मच और सल्फ्यूरिक अम्ल की कुछ बूँदें मिलाकर तैयार किया जाता है। यह विलयन विद्युत का सुचालक होता है और कॉपर के आयनों को वहन करता है।",
+        "marathi": "2 टेबलस्पून कॉपर सल्फेट आणि काही थेंब सल्फ्यूरिक आम्ल, शुद्ध पाण्यात घालून हे द्रावण तयार केले जाते. हे द्रावण विद्युत वाहक आहे आणि तांब्याचे विद्युत प्रभारित कण वाहून नेते.",
         "telugu": "మధ్యాహ్నం",
         "gujarati": "નિસ્યંદિત પાણીમાં 2 ચમચી કૉપર સલ્ફેટ અને સલ્ફ્યુરિક ઍસિડના થોડાં ટીપાં ઉમેરીને તૈયાર કરવામાં આવે છે. આ દ્રાવણ વિદ્યુતનું વહન કરે છે અને કૉપર આયનો ધરાવે છે."
     },
@@ -247,8 +247,8 @@
         "index": 28,
         "title": "tutorialStep2",
         "english": "From the other electrode, a copper plate, an equal amount of copper gets dissolved in the solution. Thus, the loss of copper from the solution is restored and the process continues. This means that copper gets transferred from one electrode to the other.",
-        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
-        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "hindi": "दूसरे इलेक्ट्रोड, अर्थात कॉपर की प्लेट से, उतनी ही मात्रा में कॉपर विलयन में घुल जाता है। इस प्रकार, विलयन से कॉपर की कमी पूरी हो जाती है और प्रक्रिया जारी रहती है। इसका अर्थ है कि कॉपर एक इलेक्ट्रोड से दूसरे इलेक्ट्रोड तक स्थानांतरित होता रहता है।",
+        "marathi": "दुसऱ्या इलेक्ट्रोडमधून, म्हणजेच तांब्याच्या प्लेटमधून, द्रावणात तितक्याच प्रमाणात तांबे विरघळते. या प्रक्रियेमुळे द्रावणातील तांब्याचे प्रमाण कायम राहते आणि तांब्याचे एका विद्युत अग्राकडून दुसऱ्या विद्युत अग्राकडे वहन होते",
         "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
         "gujarati": "બીજા ઈલેક્ટ્રૉડ પરથી, જે  તાંબાની પ્લેટનું બનેલું છે, તેમાંથી સમાન માત્રાનું કૉપર દ્રાવણમાં ઓગળી જાય છે. આ પ્રકારે, દ્રાવણમાં કૉપરની જે ખોટ પડી છે તે દ્રાવણમાં પુનઃસ્થાપિત થઈ જાય છે અને પ્રક્રિયા ચાલુ રહે છે. આનો અર્થ એ થયો કે કૉપર એક ઈલેક્ટ્રૉડ પરથી બીજા ઈલેક્ટ્રૉડ પર સ્થાનાંતરિત થાય છે."
     },
@@ -256,8 +256,8 @@
         "index": 29,
         "title": "tutorialStep3",
         "english": "When an electric current is passed through the copper sulphate solution, copper sulphate dissociates into copper and sulphate. The free copper gets drawn to the electrode connected to the negative terminal of the battery and gets deposited on it.",
-        "hindi": "दृश्य को दिन से रात में बदलते हुए देखें!",
-        "marathi": "दृश्य दिवसापासून रात्रीत बदलताना पहा!",
+        "hindi": "जब कॉपर सल्फेट विलयन में विद्युत धारा प्रवाहित की जाती है, तो कॉपर सल्फेट, कॉपर और सल्फेट आयनों में विघटित हो जाता है। मुक्त कॉपर बैटरी के ऋण टर्मिनल से जुड़े इलेक्ट्रोड की ओर आकर्षित होता है और उस पर निक्षेपित हो जाता है।",
+        "marathi": "जेव्हा कॉपर सल्फेटच्या द्रावणातून विद्युत प्रवाह जातो, तेव्हा कॉपर सल्फेटचे विघटन होऊन तांब्याचे आयन मोकळे होतात. हे तांब्याचे मोकळे आयन तांबे बॅटरीच्या ऋण ध्रुवाकडे आकर्षित होऊन तिथे चिकटते.",
         "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
         "gujarati": "જ્યારે કૉપર સલ્ફેટના દ્રાવણમાંથી વિદ્યુતપ્રવાહ પસાર થાય છે, ત્યારે કૉપર સલ્ફેટ એ કૉપર અને સલ્ફેટમાં છૂટું પડે છે. મુક્ત થયેલું તાંબું બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ તરફ આકષાય છે અને તેના પર જમા થાય છે."
     },
@@ -274,8 +274,8 @@
         "index": 31,
         "title": "Ammeter",
         "english": "Click on the battery to switch on the power.",
-        "hindi": "क्या आप वाकई गेम बंद करना चाहते हैं? आपकी प्रगति खो जाएगी।",
-        "marathi": "तुम्हाला खात्री आहे की तुम्हाला गेम बंद करायचा आहे? तुमची प्रगती गमावली जाईल.",
+        "hindi": "विद्युत स्रोत को चालू करने के लिए बैटरी पर क्लिक करें।",
+        "marathi": "पॉवर सुरु करण्यासाठी बॅटरीवर क्लिक करा.",
         "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
         "gujarati": "પાવર ચાલુ કરવા માટે બેટરી પર ક્લિક કરો."
     },
@@ -283,8 +283,8 @@
         "index": 32,
         "title": "confirmYes",
         "english": "As the current passes through the solution, the copper plate becomes _____.",
-        "hindi": "हाँ",
-        "marathi": "होय",
+        "hindi": "जैसे-जैसे विद्युत धारा विलयन से होकर प्रवाहित होती है, कॉपर की प्लेट ______ हो जाती है।",
+        "marathi": "द्रावणातून विद्युत प्रवाह जात असताना, तांब्याची प्लेट _____ होते.",
         "telugu": "అవును",
         "gujarati": "જેમ દ્રાવણમાંથી વિદ્યુતપ્રવાહ પસાર થાય છે, તેમ તાંબાની પ્લેટ _____ બને છે. "
     },
@@ -292,8 +292,8 @@
         "index": 33,
         "title": "Real and Erect ",
         "english": "thicker",
-        "hindi": "नहीं",
-        "marathi": "नाही",
+        "hindi": "मोटी",
+        "marathi": "जाड",
         "telugu": "కాదు",
         "gujarati": "જાડી"
     },
@@ -301,8 +301,8 @@
         "index": 34,
         "title": "languageSelectTitle",
         "english": "thinner",
-        "hindi": "भाषा चुनें",
-        "marathi": "भाषा निवडा",
+        "hindi": "पतली",
+        "marathi": "पातळ",
         "telugu": "భాషను ఎంచుకోండి",
         "gujarati": "પાતળી"
     },
@@ -319,10 +319,10 @@
     "index": 36,
     "title": "langPopupSubtitle",
     "english": "Submit",
-    "hindi": "ऐप में इस्तेमाल करने के लिए भाषा चुनें।",
-    "marathi": "अॅपमध्ये वापरण्यासाठी भाषा निवडा.",
-    "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
-    "gujarati": "સબમિટ"
+            "hindi": "सबमिट",
+            "marathi": "सबमिट ",
+            "telugu": "",
+            "gujarati": "સબમિટ "
   },
   {
     "index": 37,
@@ -355,8 +355,8 @@
     "index": 40,
     "title": "feedbackIncorrect",
     "english": "Ok",
-    "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
-    "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+    "hindi": "ओके",
+    "marathi": "ओके",
     "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
     "gujarati": "બરાબર"
   },
@@ -400,8 +400,8 @@
         "index": 45,
         "title": "timeOfDayNight",
         "english": "The experiment is complete. Click on the bottom left corner of your screen for more.",
-        "hindi": "रात",
-        "marathi": "रात्र",
+        "hindi": "प्रयोग पूर्ण हुआ। अधिक जानकारी के लिए अपनी स्क्रीन के निचले बाएँ कोने पर क्लिक करें।",
+        "marathi": "प्रयोग पूर्ण झाला आहे. अधिक माहितीसाठी तुमच्या स्क्रीनच्या खालच्या डाव्या कोपऱ्यावर क्लिक करा.",
         "telugu": "రాత్రి",
         "gujarati": "પ્રવૃિત્ત પૂર્ણ થઈ છે. તેના વિશે વધુ જાણવા માટે, નીચેના ડાબા ખૂણામાં આપેલા વિકલ્પો પર ક્લિક કરો."
     },
@@ -409,8 +409,8 @@
         "index": 46,
         "title": "completeTitle",
         "english": "In copper electroplating using copper sulphate solution, copper gets deposited on the _____.",
-        "hindi": "✨आप एक टाइम निंजा हैं!✨",
-        "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+        "hindi": "कॉपर सल्फेट के विलयन का उपयोग करके कॉपर के विद्युतलेपन में, कॉपर ______ पर निक्षेपित होता है।",
+        "marathi": "कॉपर सल्फेटच्या द्रावणाचा वापर करून तांब्याचे विद्युत विलेपन करताना तांबे _____ वर साचते.",
         "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
         "gujarati": "કૉપર સલ્ફેટના દ્રાવણનો ઉપયોગ કરીને થતા ઈલેક્ટ્રૉપ્લેટિંગમાં, કૉપર _____ પર જમા થાય છે."
     },
@@ -418,8 +418,8 @@
         "index": 47,
         "title": "completeMessage",
         "english": "electrode connected to the negative terminal",
-        "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
-        "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+        "hindi": "ऋण टर्मिनल से जुड़ा इलेक्ट्रोड",
+        "marathi": "ऋण ध्रुवाला जोडलेला विद्युत अग्र",
         "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
         "gujarati": "ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ"
     },
@@ -427,8 +427,8 @@
         "index": 48,
         "title": "statFirstTry",
         "english": "electrode connected to the positive terminal",
-        "hindi": "पहली कोशिश में सही",
-        "marathi": "पहिल्या प्रयत्नात बरोबर",
+        "hindi": "धन टर्मिनल से जुड़ा इलेक्ट्रोड",
+        "marathi": "धन ध्रुवाला जोडलेला विद्युत अग्र",
         "telugu": "మొదటి ప్రయత్నంలో సరి",
         "gujarati": "ધન ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ"
     },
@@ -436,8 +436,8 @@
         "index": 49,
         "title": "statAccuracy",
         "english": "battery terminal",
-        "hindi": "सटीकता",
-        "marathi": "अचूकता",
+        "hindi": "बैटरी के टर्मिनल",
+        "marathi": "बॅटरी ध्रुव",
         "telugu": "ఖచ్చితత్వం",
         "gujarati": "બેટરીના ધ્રુુવો"
     },
@@ -445,8 +445,8 @@
         "index": 50,
         "title": "playAgainTitle",
         "english": "surface of the solution",
-        "hindi": "फिर से खेलें",
-        "marathi": "पुन्हा खेळा",
+        "hindi": "विलयन की सतह",
+        "marathi": "द्रावणाचा पृष्ठभाग",
         "telugu": "మళ్లీ ఆడండి",
         "gujarati": "દ્રાવણની સપાટી"
     },
@@ -454,8 +454,8 @@
         "index": 51,
         "title": "Telescope",
         "english": "Correct! When the current is passed, free copper from the solution gets deposited on the electrode connected to the negative terminal of the battery.",
-        "hindi": "कैसे खेलें",
-        "marathi": "कसे खेळायचे",
+        "hindi": "सही! जब विद्युत धारा प्रवाहित की जाती है, तो विलयन से मुक्त कॉपर बैटरी के ऋण टर्मिनल से जुड़े इलेक्ट्रोड पर निक्षेपित हो जाता है।",
+        "marathi": "बरोबर आहे ! द्रावणातून विद्युत प्रवाह जाताना, द्रावणातील मुक्त तांबे बॅटरीच्या ऋण ध्रुवाशी जोडलेल्या विद्युत अग्रावर जमा होते.",
         "telugu": "ఎలా ఆడాలి",
         "gujarati": "સાચું! જ્યારે પ્રવાહ પસાર થાય છે, ત્યારે દ્રાવણમાંથી મુક્ત થયેલું કૉપર બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે."
     },
@@ -463,8 +463,8 @@
         "index": 52,
         "title": "shaving mirror",
         "english": "Incorrect! When the current is passed, free copper from the solution gets deposited on the electrode connected to the negative terminal of the battery. ",
-        "hindi": "एक इंटरैक्टिव घड़ी के साथ समय बताना सीखें!",
-        "marathi": "एका इंटरॅक्टिव घड्याळाने वेळ सांगायला शिका!",
+        "hindi": "गलत! जब विद्युत धारा प्रवाहित की जाती है, तो विलयन से मुक्त कॉपर बैटरी के ऋण टर्मिनल से जुड़े इलेक्ट्रोड पर निक्षेपित हो जाता है।",
+        "marathi": "चुकीचे आहे! द्रावणातून विद्युत प्रवाह जाताना, द्रावणातील मुक्त तांबे बॅटरीच्या ऋण ध्रुवाशी जोडलेल्या विद्युत अग्रावर जमा होते.",
         "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
         "gujarati": "ખોટું! જ્યારે વિદ્યુતપ્રવાહ પસાર થાય છે, ત્યારે દ્રાવણમાંથી મુક્ત થયેલું કૉપર બેટરીના ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે."
     },
@@ -472,8 +472,8 @@
         "index": 53,
         "title": "tutorialStep1",
         "english": "A bicycle handle is shiny and does not rust easily because it is _____.",
-        "hindi": "प्रश्न में समय देखें।",
-        "marathi": "प्रश्नातील वेळ पहा.",
+        "hindi": "साइकिल का हैंडल चमकदार होता है और आसानी से जंग नहीं लगता क्योंकि यह ______ होता है।",
+        "marathi": "सायकलचे हँडल आकर्षक असते आणि ते सहज गंजतही नाही कारण ते _____ आहे.",
         "telugu": "ప్రశ్నలో సమయం చూడండి.",
         "gujarati": "સાઈકલનું હેન્ડલ ચમકદાર હોય છે અને તેને સરળતાથી કાટ લાગતો નથી કારણ કે તે _____ હોય છે."
     },
@@ -481,8 +481,8 @@
         "index": 54,
         "title": "tutorialStep2",
         "english": "made completely of chromium     ",
-        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
-        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "hindi": "पूरी तरह क्रोमियम से बना हुआ",
+        "marathi": "पूर्णपणे क्रोमियमपासून बनवलेले.",
         "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
         "gujarati": "સંપૂર્ણપણે ક્રોમિયમનું બનેલું"
     },
@@ -490,8 +490,8 @@
         "index": 55,
         "title": "tutorialStep3",
         "english": "painted with chromium",
-        "hindi": "दृश्य को दिन से रात में बदलते हुए देखें!",
-        "marathi": "दृश्य दिवसापासून रात्रीत बदलताना पहा!",
+        "hindi": "क्रोमियम से रंगा हुआ",
+        "marathi": "क्रोमियमने रंगवलेले",
         "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
         "gujarati": "ક્રોમિયમથી રંગેલું"
     },
@@ -499,8 +499,8 @@
         "index": 56,
         "title": "tutorialStep4",
         "english": "mixed with chromium during manufacture",
-        "hindi": "जब आप तैयार हों तो जाँचें पर क्लिक करें।",
-        "marathi": "तुम्ही तयार झाल्यावर तपासा वर क्लिक करा.",
+        "hindi": "निर्माण के दौरान क्रोमियम के साथ मिश्रित",
+        "marathi": "निर्मिती दरम्यान क्रोमियम मिसळलेले",
         "telugu": "మీరు సిద్ధంగా ఉన్నప్పుడు తనిఖీ చేయండి క్లిక్ చేయండి.",
         "gujarati": "ઉત્પાદન દર િમયાન ક્રોમિયમ સાથે  મિશ્રિત"
     },
@@ -508,8 +508,8 @@
         "index": 57,
         "title": "closeConfirmMessage",
         "english": "Let us explore",
-        "hindi": "क्या आप वाकई गेम बंद करना चाहते हैं? आपकी प्रगति खो जाएगी।",
-        "marathi": "तुम्हाला खात्री आहे की तुम्हाला गेम बंद करायचा आहे? तुमची प्रगती गमावली जाईल.",
+        "hindi": "आइए जानें",
+        "marathi": "चला, शोध घेऊ या.",
         "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
         "gujarati": "ચાલો જાણીએ"
     },
@@ -517,8 +517,8 @@
         "index": 58,
         "title": "confirmYes",
         "english": "electroplated with chromium",
-        "hindi": "हाँ",
-        "marathi": "होय",
+        "hindi": "क्रोमियम से विद्युतलेपित",
+        "marathi": "क्रोमियमने विद्युत विलेपन केलेले",
         "telugu": "అవును",
         "gujarati": "ક્રોમિયમનું ઈલેક્ટ્રૉપ્લેટિંગ કરેલું"
     },
@@ -526,8 +526,8 @@
         "index": 59,
         "title": "Real and Erect",
         "english": "Correct! Chromium electroplating improves the durability and creates a polished effect. Hence, it would be the best choice for plating the handlebars.",
-        "hindi": "नहीं",
-        "marathi": "नाही",
+        "hindi": "सही! क्रोमियम का विद्युतलेपन टिकाऊपन को बढ़ाता है और चमकदार रूप प्रदान करता है। इसलिए, हैंडलबार पर लेपन के लिए यह सबसे उपयुक्त विकल्प है।",
+        "marathi": "बरोबर आहे ! क्रोमियमने केलेल्या विद्युत विलेपनामुळे टिकाऊपणा वाढतो आणि वस्तूला चकाकी येऊन वस्तू आकर्षक दिसते. म्हणूनच, हँडलबारवर विलेपन करण्यासाठी क्रोमियम विद्युत विलेपन हा सर्वोत्तम पर्याय आहे.",
         "telugu": "కాదు",
         "gujarati": "સાચું! ક્રોમિયમ ઈલેક્ટ્રૉપ્લેટિંગ ટકાઉપણું વધારે છે અને ચળકાટ આપે છે. તેથી, સાઈકલના હેન્ડલ  પર પ્લેટિંગ માટે તે શ્રેષ્ઠ વિકલ્પ છે."
     },
@@ -535,8 +535,8 @@
         "index": 60,
         "title": "languageSelectTitle",
         "english": "Incorrect! Chromium electroplating improves the durability and creates a polished effect. Hence, it would be the best choice for plating the handlebars.",
-        "hindi": "भाषा चुनें",
-        "marathi": "भाषा निवडा",
+        "hindi": "गलत! क्रोमियम का विद्युतलेपन टिकाऊपन को बढ़ाता है और चमकदार रूप प्रदान करता है। इसलिए, हैंडलबार पर लेपन के लिए यह सबसे उपयुक्त विकल्प है।",
+        "marathi": "चुकीचे आहे! क्रोमियमने केलेल्या विद्युत विलेपनामुळे टिकाऊपणा वाढतो आणि वस्तूला चकाकी येऊन वस्तू आकर्षक दिसते. म्हणूनच, हँडलबारवर विलेपन करण्यासाठी क्रोमियम विद्युत विलेपन हा सर्वोत्तम पर्याय आहे",
         "telugu": "భాషను ఎంచుకోండి",
         "gujarati": "ખોટું! ક્રોમિયમ ઈલેક્ટ્રૉપ્લેટિંગ ટકાઉપણું વધારે છે અને ચળકાટ આપે છે. તેથી, સાઈકલના હેન્ડલ પર પ્લેટિંગ માટે તે શ્રેષ્ઠ વિકલ્પ છે. "
     },
@@ -544,8 +544,8 @@
     "index": 61,
     "title": "langPopupTitle",
     "english": "That’s correct!",
-    "hindi": "अपनी भाषा चुनें",
-    "marathi": "तुमची भाषा निवडा",
+    "hindi": "यह सही है!",
+    "marathi": "बरोबर आहे !",
     "telugu": "మీ భాషను ఎంచుకోండి",
     "gujarati": "તે સાચું છે!"
   },
@@ -553,8 +553,8 @@
     "index": 62,
     "title": "langPopupSubtitle",
     "english": "That’s incorrect!",
-    "hindi": "ऐप में इस्तेमाल करने के लिए भाषा चुनें।",
-    "marathi": "अॅपमध्ये वापरण्यासाठी भाषा निवडा.",
+    "hindi": "यह गलत है!",
+    "marathi": "चुकीचे आहे !",
     "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
     "gujarati": "તે ખોટું છે!"
   },
@@ -562,8 +562,8 @@
         "index": 63,
         "title": "langPopupSubtitle",
         "english": "During an electroplating experiment with electrodes A and B, the metal was deposited at electrode B. What will happen if the electrodes are interchanged?",
-        "hindi": "",
-        "marathi": "",
+        "hindi": "विद्युतलेपन के प्रयोग में, जब इलेक्ट्रोड A और B का उपयोग किया गया, तो धातु का निक्षेपण इलेक्ट्रोड B पर हुआ। यदि इलेक्ट्रोडों को आपस में बदल दिया जाए, तो क्या होगा?",
+        "marathi": "विद्युत अग्र A आणि विद्युत अग्र B यांच्यासोबतच्या विद्युत विलेपन प्रयोगादरम्यान, धातू B चा थर विद्युत अग्रावर चिकटला. विद्युत अग्रांची अदलाबदल केल्यास काय होते ?",
         "telugu": "",
         "gujarati": "ઈલેક્ટ્રૉડ A અને B સાથેના ઈલેક્ટ્રૉપ્લેટિંગ પ્રયોગ દર િમયાન, ધાતુ ઈલેક્ટ્રૉડ B પર જમા થઈ હતી. જો ઈલેક્ટ્રૉડની અદલાબદલી કરવામાં આવે તો શું થશે?"
     },
@@ -571,8 +571,8 @@
         "index": 64,
         "title": "Focal Length",
         "english": "No coating will occur",
-        "hindi": "",
-        "marathi": "",
+        "hindi": "कोई लेपन नहीं होगा",
+        "marathi": "कोणतेही विलेपन होणार नाही.",
         "telugu": "",
         "gujarati": "કોઈ આવરણ થશે નહીં."
     },
@@ -589,19 +589,19 @@
     "index": 66,
     "title": "langPopupSubtitle",
     "english": "Labels",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "લેબલ્સ"
+            "hindi": "लेबल ",
+            "marathi": "लेबल्स",
+            "telugu": "లేబల్స్",
+            "gujarati": "લેબલ્સ"
   },
     {
     "index": 67,
     "title": "langPopupSubtitle",
-    "english": "Quiz",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "પ્રશ્નોત્તરી"
+   "english": "Quiz",
+"hindi": "प्रश्नोत्तरी",
+"marathi": "प्रश्नमंजुषा",
+"telugu": "క్విజ్",
+"gujarati": "પ્રશ્નોત્તરી"
   },
     {
         "index": 68,
@@ -615,11 +615,11 @@
    {
     "index": 69,
     "title": "langPopupSubtitle",
-    "english": "Summary",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "સારાંશ"
+   "english": "Summary",
+"hindi": "सारांश",
+"marathi": "सारांश",
+"telugu": "సారాంశం",
+"gujarati": "સારાંશ"
   },
    {
     "index": 70,
@@ -634,19 +634,19 @@
     "index": 71,
     "title": "langPopupSubtitle",
     "english": "Question",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "પ્રશ્ન"
+"hindi": "प्रश्न",
+"marathi": "प्रश्न",
+"telugu": "ప్రశ్న",
+"gujarati": "પ્રશ્ન"
   },
    {
     "index": 72,
     "title": "langPopupSubtitle",
     "english": "Continue",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "ચાલુ રાખો"
+"hindi": "जारी रखें",
+"marathi": "सुरू ठेवा",
+"telugu": "కొనసాగించు",
+"gujarati": "ચાલુ રાખો"
   },
    {
     "index": 73,
@@ -661,8 +661,8 @@
         "index": 74,
         "title": "langPopupSubtitle",
         "english": "The metal will deposit on electrode A",
-        "hindi": "",
-        "marathi": "",
+        "hindi": "धातु इलेक्ट्रोड A पर निक्षेपित होगी",
+        "marathi": "धातू , विद्युत अग्रावर A चिकटेल",
         "telugu": "",
         "gujarati": "ધાતુ ઈલેક્ટ્રૉડ A પર જમા થશે."
     },
@@ -670,8 +670,8 @@
         "index": 75,
         "title": "langPopupSubtitle",
         "english": "The solution will stop conducting",
-        "hindi": "",
-        "marathi": "",
+        "hindi": "विलयन विद्युत का सुचालक होना बंद कर देगा",
+        "marathi": "द्रावण विद्युत वहन थांबवेल",
         "telugu": "",
         "gujarati": "દ્રાવણ વિદ્યુતવહન કરવાનું બંધ કરશે."
     },
@@ -679,8 +679,8 @@
         "index": 76,
         "title": "langPopupSubtitle",
         "english": "The metal will continue to deposit at electrode B",
-        "hindi": "",
-        "marathi": "",
+        "hindi": "धातु इलेक्ट्रोड B पर ही निक्षेपित होती रहेगी",
+        "marathi": "धातू , विद्युत अग्रावर B चिकटेल",
         "telugu": "",
         "gujarati": "ધાતુ ઈલેક્ટ્રૉડ B પર જમા થવાનું ચાલુ રાખશે."
     },
@@ -688,8 +688,8 @@
         "index": 77,
         "title": "langPopupSubtitle",
         "english": "Incorrect! The metal always deposits at the electrode connected to the negative terminal. When these were interchanged, electrode A became the negative electrode.",
-        "hindi": "",
-        "marathi": "",
+        "hindi": "गलत! धातु हमेशा ऋण टर्मिनल से जुड़े इलेक्ट्रोड पर निक्षेपित होती है। जब इन्हें आपस में बदला गया, तो इलेक्ट्रोड A ऋण टर्मिनल से जुड़ा इलेक्ट्रोड बन गया।",
+        "marathi": "चूक आहे ! धातू नेहमी ऋण ध्रुवाला जोडलेल्या विद्युत अग्रावर जमा होतो. जेव्हा यांची अदलाबदल होते, तेव्हा विद्युत अग्र A ऋण विद्युत अग्र बनतो.",
         "telugu": "",
         "gujarati": "ખોટું! ધાતુ હંમેશા ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે. જ્યારે તેની અદલાબદલી કરવામાં આવી, ત્યારે ઈલેક્ટ્રૉડ A ઋણ ઈલેક્ટ્રૉડ બન્યો."
     },
@@ -697,8 +697,8 @@
         "index": 78,
         "title": "langPopupSubtitle",
         "english": "Correct! The metal always deposits at the electrode connected to the negative terminal. When these were interchanged, electrode A became the negative electrode.",
-        "hindi": "",
-        "marathi": "",
+        "hindi": "सही! धातु हमेशा ऋण टर्मिनल से जुड़े इलेक्ट्रोड पर निक्षेपित होती है। जब इन्हें आपस में बदला गया, तो इलेक्ट्रोड A ऋण टर्मिनल से जुड़ा इलेक्ट्रोड बन गया।",
+        "marathi": "बरोबर आहे ! धातू नेहमी ऋण ध्रुवाला जोडलेल्या विद्युत अग्रावर जमा होतो. जेव्हा यांची अदलाबदल होते, तेव्हा विद्युत अग्र A ऋण विद्युत अग्र बनतो.",
         "telugu": "",
         "gujarati": "સાચું! ધાતુ હંમેશા ઋણ ધ્રુુવ સાથે જોડાયેલા ઈલેક્ટ્રૉડ પર જમા થાય છે. જ્યારે તેની અદલાબદલી કરવામાં આવી, ત્યારે ઈલેક્ટ્રૉડ A ઋણ ઈલેક્ટ્રૉડ બન્યો."
     },
@@ -724,28 +724,28 @@
     "index": 81,
     "title": "langPopupSubtitle",
     "english": "Accuracy",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "ચોકસાઈ"
+"hindi": "सटीकता",
+"marathi": "अचूकता",
+"telugu": "ఖచ్చితత్వం",
+"gujarati": "ચોકસાઈ"
   },
   {
     "index": 82,
     "title": "langPopupSubtitle",
-    "english": "Incorrect",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "ખોટું"
+      "english": "Incorrect",
+            "hindi": "गलत",
+            "marathi": "चूक",
+            "telugu": "",
+            "gujarati": "ખોટું"
   },
   {
     "index": 83,
     "title": "langPopupSubtitle",
     "english": "Correct",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "સાચું"
+            "hindi": "सही",
+            "marathi": "बरोबर",
+            "telugu": "",
+            "gujarati": "સાચું"
   },
   {
     "index": 84,
@@ -1048,10 +1048,10 @@
     "index": 118,
     "title": "Next",
     "english": "Next",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "આગલું"
+            "hindi": "नेक्स्ट",
+            "marathi": "पुढील",
+            "telugu": "నెక్స్ట్",
+            "gujarati": "આગલું"
   },
     {
         "index": 119,
@@ -1165,10 +1165,10 @@
     "index": 131,
     "title": "Introduction",
     "english": "Introduction",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "પરિચય"
+"hindi": "परिचय",
+"marathi": "परिचय ",
+"telugu": "",
+"gujarati": "પરિચય"
   },
   {
     "index": 132,

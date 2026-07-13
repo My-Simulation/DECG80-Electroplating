@@ -4612,8 +4612,8 @@ MonoBehaviour:
   fontWeights: []
   normalStyle: 0
   normalSpacingOffset: 0
-  boldStyle: 3
-  boldSpacing: 7
+  boldStyle: 0
+  boldSpacing: 0
   italicStyle: 35
   tabSize: 10
 --- !u!21 &4983698627731728144
@@ -4690,8 +4690,8 @@ Material:
     - _PerspectiveFilter: 0.875
     - _Reflectivity: 10
     - _ScaleRatioA: 0.6666667
-    - _ScaleRatioB: 0.16666667
-    - _ScaleRatioC: 0.16666667
+    - _ScaleRatioB: 0.6666667
+    - _ScaleRatioC: 0.6666667
     - _ScaleX: 1
     - _ScaleY: 1
     - _ShaderFlags: 0
@@ -4710,7 +4710,7 @@ Material:
     - _UnderlaySoftness: 0
     - _VertexOffsetX: 0
     - _VertexOffsetY: 0
-    - _WeightBold: 3
+    - _WeightBold: 0
     - _WeightNormal: 0
     m_Colors:
     - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}

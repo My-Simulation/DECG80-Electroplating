@@ -1,11 +1,43 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Collections.Generic;
-using UnityEngine;
 using IndianFontCorrector;
-using System;
+using UnityEngine;
 
 public class HindiConverter : Converter
 {
+    private List<string> ignoreWords = new List<string>()
+    {
+        "ध्रुव", "ध्रूव","ट्रे","बऱ्याच",  "स्ट्रॉ" , "र्क" ,"इलेक्ट्रीशियन" ,"नाइट्रोजन" ,"नायट्रोजन" ,"मुट्ठी" , "इलेक्ट्रोड"
+    };
+
+    private Dictionary<string, string> customReplacements = new Dictionary<string, string>()
+    {
+         { "र्क", "\uE6E5\uE781" },
+         { "र्बो", "\uE6FC\uE898" },
+           { "र्वो", "\uE705\uE898" },
+         { "के", "\uE6E5\u0947" },
+          { "कै", "\uE6E5\uE718" },
+         { "हृ", "\uE861" },
+          { "ज़्", "\uE7B0" },
+         { "ज़", "\uE72B" },
+         { "रू", "\uE86C" },
+         { "रु", "\uE86B" },
+          { "त्ति", "\uE925\uE8D3" },
+         { "त्त्", "\uE8D4" },
+         { "त्त", "\uE8D3" },
+         { "ट्", "\uE78D" },
+         { "ड़ि", "\uE925\uE72C" },
+         { "र्थों", "\u0925\uE899" },
+          { "र्गों", "\uE6E7\uE899" },
+         { "ों", "\uE897" },
+         { "क्षि", "\uE925\uE77F" },
+          { "ड्डि", "\uE925\uE8CD" },
+
+
+
+
+    };
     public override bool Init()
     {
         Language = Language.Hindi;
@@ -14,6 +46,36 @@ public class HindiConverter : Converter
     public override string Convert(string text)
     {
         string Value = text;
+
+        // Protect ignored words specifically for customReplacements
+        Dictionary<string, string> protectedWords = new Dictionary<string, string>();
+        int placeholderCount = 0;
+        foreach (string word in ignoreWords)
+        {
+            if (!string.IsNullOrEmpty(word) && Value.Contains(word))
+            {
+                string placeholder = $"__IGN_{placeholderCount++}__";
+                protectedWords[placeholder] = word;
+                Value = Value.Replace(word, placeholder);
+            }
+        }
+
+        // Apply custom replacements with TMPro font tag
+        foreach (var kvp in customReplacements)
+        {
+            if (Value.Contains(kvp.Key))
+            {
+                // NOTE: Change "soGUJ010 SDF" to your Hindi fallback font name if needed!
+                string replacement = $"<font=\"soGUJ010 SDF\">{kvp.Value}</font>";
+                Value = Value.Replace(kvp.Key, replacement);
+            }
+        }
+
+        // Restore protected words
+        foreach (var kvp in protectedWords)
+        {
+            Value = Value.Replace(kvp.Key, kvp.Value);
+        }
 
         List<string> hindicharacters = new List<string>{"क","ख","ग","घ","ङ","च","छ","ज","झ","ञ","ट","ठ",
             "ड","ढ","ण","त","थ","द","ध","न","ऩ","प","फ","ब","भ","म","य","र","ऱ","ल","ळ","ऴ","व","श","ष",
@@ -144,7 +206,7 @@ public class HindiConverter : Converter
         string AppendStringM = System.Convert.ToChar(appendValueM).ToString();
 
         int appendValueIR = System.Convert.ToInt32("E781", 16);
-        string AppendStringIR =System.Convert.ToChar(appendValueIR).ToString();
+        string AppendStringIR = System.Convert.ToChar(appendValueIR).ToString();
 
         int appendValueET = System.Convert.ToInt32("E922", 16);
         string AppendStringET = System.Convert.ToChar(appendValueET).ToString();
@@ -189,6 +251,19 @@ public class HindiConverter : Converter
 
             Value = Value.Replace("हृ", AppendString);
         }
+
+        if (Value.Contains("ऱ्") && Value.Contains("य"))
+        {
+            int appendValue = System.Convert.ToInt32("E79D", 16);
+            string AppendString = System.Convert.ToChar(appendValue).ToString();
+
+            // Common Marathi patterns
+            if (Value.Contains("ऱ्" + "या"))
+                Value = Value.Replace("ऱ्" + "या", AppendString + "या");
+            else if (Value.Contains("ऱ्" + "य"))
+                Value = Value.Replace("ऱ्" + "य", AppendString + "य");
+        }
+
 
         if (Value.Contains("न्न"))
         {
@@ -283,7 +358,7 @@ public class HindiConverter : Converter
             Value = Value.Replace("र्" + "श्" + "व", AppendString + AppendStringIR);
 
         }
-       
+
         if (Value.Contains("श्व"))
         {
             int appendValue = System.Convert.ToInt32("E8F9", 16);
@@ -307,9 +382,9 @@ public class HindiConverter : Converter
                 Value = Value.Replace("द्" + "व" + AppendStringE, AppendStringE + AppendString);
             }
             Value = Value.Replace("द्" + "व", AppendString);
-           
+
         }
-        
+
         if (Value.Contains("त्") && Value.Contains("त"))
         {
 
@@ -373,7 +448,7 @@ public class HindiConverter : Converter
                 }
                 if (Value.Contains(wrongCharacters[i].character) && Value.Contains(ircharacters[j].character) && Value.Contains("र"))
                 {
-                   
+
                     int appendValue2 = System.Convert.ToInt32(wrongCharacters[i].unicode, 16);
                     string AppendString2 = System.Convert.ToChar(appendValue2).ToString();
 
@@ -387,7 +462,7 @@ public class HindiConverter : Converter
 
             }
         }
-      
+
         for (int i = 0; i < hindicharacters.Count; i++)
         {
 
@@ -402,7 +477,7 @@ public class HindiConverter : Converter
                 }
                 Value = Value.Replace("क्" + "ष्" + hindicharacters[i], AppendString2 + hindicharacters[i]);
             }
-            
+
         }
 
         if (Value.Contains("क्") && Value.Contains("ष"))
@@ -419,7 +494,7 @@ public class HindiConverter : Converter
         {
             if (Value.Contains("र्") && Value.Contains(ircharacters[i].character) && Value.Contains("रो"))
             {
-               
+
                 int appendValue = System.Convert.ToInt32(ircharacters[i].unicode, 16);
                 string AppendString = System.Convert.ToChar(appendValue).ToString();
 
@@ -436,7 +511,7 @@ public class HindiConverter : Converter
             }
             if (Value.Contains("र्") && Value.Contains(ircharacters[i].character) && Value.Contains("र"))
             {
-               
+
                 int appendValue = System.Convert.ToInt32(ircharacters[i].unicode, 16);
                 string AppendString = System.Convert.ToChar(appendValue).ToString();
 
@@ -458,7 +533,7 @@ public class HindiConverter : Converter
 
                 Value = Value.Replace(ircharacters[i].character + "रु", AppendString + AppendString2);
             }
-         
+
             if (Value.Contains(ircharacters[i].character) && Value.Contains("र"))
             {
                 int AppendValue = System.Convert.ToInt32(ircharacters[i].unicode, 16);
@@ -486,15 +561,15 @@ public class HindiConverter : Converter
             }
         }
 
-       
+
         for (int i = 0; i < wrongCharacters.Count; i++)
         {
             for (int j = 0; j < wrongCharacters.Count; j++)
             {
                 for (int k = 0; k < hindicharacters.Count; k++)
                 {
-                   if (Value.Contains(wrongCharacters[i].character) && Value.Contains(wrongCharacters[j].character))
-                   {
+                    if (Value.Contains(wrongCharacters[i].character) && Value.Contains(wrongCharacters[j].character))
+                    {
                         int AppendValue2 = System.Convert.ToInt32(wrongCharacters[i].unicode, 16);
                         string AppendString2 = System.Convert.ToChar(AppendValue2).ToString();
 
@@ -553,12 +628,12 @@ public class HindiConverter : Converter
             }
         }
 
-        
+
         for (int i = 0; i < ocharacters.Count; i++)
         {
             if (Value.Contains("र्") && Value.Contains(ocharacters[i].OCharacter))
             {
-             
+
                 int appendValue = System.Convert.ToInt32("E899", 16);
                 string AppendString = System.Convert.ToChar(appendValue).ToString();
                 Value = Value.Replace("र्" + ocharacters[i].OCharacter, ocharacters[i].HindiCharacter + AppendString);
@@ -577,8 +652,8 @@ public class HindiConverter : Converter
                 {
                     int appendValue = System.Convert.ToInt32(wrongCharacters[j].unicode, 16);
                     string AppendString = System.Convert.ToChar(appendValue).ToString();
-                 
-                    Value = Value.Replace("र्" + wrongCharacters[j].character + ocharacters[i].AACharacter, AppendString+ocharacters[i].AACharacter + AppendStringIR);
+
+                    Value = Value.Replace("र्" + wrongCharacters[j].character + ocharacters[i].AACharacter, AppendString + ocharacters[i].AACharacter + AppendStringIR);
                 }
             }
 
@@ -589,7 +664,7 @@ public class HindiConverter : Converter
 
         }
 
-     
+
         for (int i = 0; i < wrongCharacters.Count; i++)
         {
             for (int j = 0; j < hindicharacters.Count; j++)
@@ -658,7 +733,7 @@ public class HindiConverter : Converter
             {
                 if (word.EndsWith(wrongCharacters[i].character))
                 {
-                 
+
                     endsWithWrongCharacter = true;
                     break;
                 }
@@ -676,7 +751,7 @@ public class HindiConverter : Converter
                     }
                 }
             }
-           
+
         }
 
         if (Value.Contains("श्") && Value.Contains("रु"))
@@ -690,7 +765,7 @@ public class HindiConverter : Converter
             Value = Value.Replace("श्" + "रु", AppendString + AppendString2);
 
         }
-        
+
         if (Value.Contains("रु"))
         {
             int appendValue = System.Convert.ToInt32("E86B", 16);
@@ -888,11 +963,11 @@ public class HindiConverter : Converter
         {
             int appendValue = System.Convert.ToInt32("E72E", 16);
             string AppendString = System.Convert.ToChar(appendValue).ToString();
-            Value = Value.Replace("फ़" + AppendStringE, AppendStringM+AppendString);
+            Value = Value.Replace("फ़" + AppendStringE, AppendStringM + AppendString);
         }
         if (Value.Contains("ढ़") && Value.Contains(AppendStringE))
         {
-            
+
             Value = Value.Replace("ढ़" + AppendStringE, AppendStringM + "ढ़");
         }
         if (Value.Contains("श्"))
@@ -901,7 +976,7 @@ public class HindiConverter : Converter
             int appendValue2 = System.Convert.ToInt32("E7A1", 16);
             string AppendString2 = System.Convert.ToChar(appendValue2).ToString();
             Value = Value.Replace("श्", AppendString2);
-           
+
         }
 
 
@@ -913,18 +988,18 @@ public class HindiConverter : Converter
 
 
 
-    [System.Serializable]
-    public class WrongCharacters
-    {
-        public string character;
-        public string unicode;
-    }
+[System.Serializable]
+public class WrongCharacters
+{
+    public string character;
+    public string unicode;
+}
 
-    [System.Serializable]
-    public class OCharacters
-    {
-        public string OCharacter;
-        public string HindiCharacter;
-        public string ECharacter;
-        public string AACharacter;
-    }
+[System.Serializable]
+public class OCharacters
+{
+    public string OCharacter;
+    public string HindiCharacter;
+    public string ECharacter;
+    public string AACharacter;
+}

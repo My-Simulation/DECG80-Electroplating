@@ -15,6 +15,7 @@ TagManager:
   - Rehoestat
   - Backbone
   - Ribcage
+  - MenuButton
   layers:
   - Default
   - TransparentFX

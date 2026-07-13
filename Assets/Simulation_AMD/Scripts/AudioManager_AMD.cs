@@ -24,7 +24,19 @@ public class AudioManager_AMD : MonoBehaviour
     [Header("English")]
     public Sound[] sounds;
     public AudioClip[] audioClips;
+
+    [Header("Gujarati")]
     public AudioClip[] audioClips_Gujarati;
+
+    [Header("Hindi")]
+    public AudioClip[] audioClips_Hindi;
+
+    [Header("Marathi")]
+    public AudioClip[] audioClips_Marathi;
+
+    [Header("Telugu")]
+    public AudioClip[] audioClips_Telugu;
+
     public int lastPlayedAudio = -99;
     void Awake()
     {
@@ -38,18 +50,39 @@ public class AudioManager_AMD : MonoBehaviour
             return;
         }
         DontDestroyOnLoad(gameObject);
+        CreateAudioSources();
+    }
+
+    private void CreateAudioSources()
+    {
+        if (sounds == null) return;
+        foreach (Sound s in sounds)
+        {
+            if (s.source == null)
+            {
+                s.source = gameObject.AddComponent<AudioSource>();
+                s.source.playOnAwake = false;
+                s.source.clip = s.clip;
+            }
+        }
     }
     public void SetAudiosToEnglish()
     {
-        for (int i = 0; i < audioClips.Length; i++)
+        CreateAudioSources();
+        if (audioClips == null || audioClips.Length == 0) return;
+
+        for (int i = 0; i < audioClips.Length && i < sounds.Length; i++)
         {
             sounds[i].clip = audioClips[i];
             sounds[i].name = audioClips[i].name;
         }
         foreach (Sound s in sounds)
         {
-            s.source.playOnAwake = false;
-            s.source.clip = s.clip;
+            if (s != null && s.source != null)
+            {
+                s.source.playOnAwake = false;
+                s.source.clip = s.clip;
+            }
         }
         if (lastPlayedAudio != -99)
         {
@@ -64,19 +97,124 @@ public class AudioManager_AMD : MonoBehaviour
             s.source.Stop();
         }
         lastPlayedAudio = -99;
+        audioIndex = -99;
     }
-
+    public void StopAudioToBePlayedFromLanguageChange1()
+    {
+        if (lastPlayedAudio != -99)
+        {
+            //   Sound s = sounds[lastPlayedAudio];
+            //s.source.Stop();
+        }
+        //  lastPlayedAudio = -99;
+        //    audioIndex = -99;
+    }
+    public bool IsStopAudio;
     public void SetAudiosToGujarati()
     {
-        for (int i = 0; i < audioClips_Gujarati.Length; i++)
+        CreateAudioSources();
+        if (audioClips_Gujarati == null || audioClips_Gujarati.Length == 0)
+        {
+            Debug.LogWarning("Gujarati audio clips not assigned, falling back to English");
+            SetAudiosToEnglish();
+            return;
+        }
+        for (int i = 0; i < audioClips_Gujarati.Length && i < sounds.Length; i++)
         {
             sounds[i].clip = audioClips_Gujarati[i];
             sounds[i].name = audioClips_Gujarati[i].name;
         }
         foreach (Sound s in sounds)
         {
-            s.source.playOnAwake = false;
-            s.source.clip = s.clip;
+            if (s != null && s.source != null)
+            {
+                s.source.playOnAwake = false;
+                s.source.clip = s.clip;
+            }
+        }
+        if (lastPlayedAudio != -99)
+        {
+            Play(lastPlayedAudio);
+        }
+    }
+
+    public void SetAudiosToHindi()
+    {
+        CreateAudioSources();
+        if (audioClips_Hindi == null || audioClips_Hindi.Length == 0)
+        {
+            Debug.LogWarning("Hindi audio clips not assigned, falling back to English");
+            SetAudiosToEnglish();
+            return;
+        }
+        for (int i = 0; i < audioClips_Hindi.Length && i < sounds.Length; i++)
+        {
+            sounds[i].clip = audioClips_Hindi[i];
+            sounds[i].name = audioClips_Hindi[i].name;
+        }
+        foreach (Sound s in sounds)
+        {
+            if (s != null && s.source != null)
+            {
+                s.source.playOnAwake = false;
+                s.source.clip = s.clip;
+            }
+        }
+        if (lastPlayedAudio != -99)
+        {
+            Play(lastPlayedAudio);
+        }
+    }
+
+    public void SetAudiosToMarathi()
+    {
+        CreateAudioSources();
+        if (audioClips_Marathi == null || audioClips_Marathi.Length == 0)
+        {
+            Debug.LogWarning("Marathi audio clips not assigned, falling back to English");
+            SetAudiosToEnglish();
+            return;
+        }
+        for (int i = 0; i < audioClips_Marathi.Length && i < sounds.Length; i++)
+        {
+            sounds[i].clip = audioClips_Marathi[i];
+            sounds[i].name = audioClips_Marathi[i].name;
+        }
+        foreach (Sound s in sounds)
+        {
+            if (s != null && s.source != null)
+            {
+                s.source.playOnAwake = false;
+                s.source.clip = s.clip;
+            }
+        }
+        if (lastPlayedAudio != -99)
+        {
+            Play(lastPlayedAudio);
+        }
+    }
+
+    public void SetAudiosToTelugu()
+    {
+        CreateAudioSources();
+        if (audioClips_Telugu == null || audioClips_Telugu.Length == 0)
+        {
+            Debug.LogWarning("Telugu audio clips not assigned, falling back to English");
+            SetAudiosToEnglish();
+            return;
+        }
+        for (int i = 0; i < audioClips_Telugu.Length && i < sounds.Length; i++)
+        {
+            sounds[i].clip = audioClips_Telugu[i];
+            sounds[i].name = audioClips_Telugu[i].name;
+        }
+        foreach (Sound s in sounds)
+        {
+            if (s != null && s.source != null)
+            {
+                s.source.playOnAwake = false;
+                s.source.clip = s.clip;
+            }
         }
         if (lastPlayedAudio != -99)
         {
@@ -86,13 +224,9 @@ public class AudioManager_AMD : MonoBehaviour
 
     private void Start()
     {
-        foreach (Sound s in sounds)
-        {
-            s.source = gameObject.AddComponent<AudioSource>();
-            s.source.playOnAwake = false;
-            s.source.clip = s.clip;
-        }
-        SetAudiosToEnglish();
+        CreateAudioSources();
+        // Removed SetAudiosToEnglish() from here as it overrides the language from URL parameters.
+        // LocalizationManager will handle setting the correct language in its own Start().
     }
 
     public void Mute()
